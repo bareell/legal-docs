@@ -50,7 +50,7 @@
   <main class="wrap">
     <span class="badge"><span class="dot"></span> Reviora</span>
     <h1>Privacy Policy</h1>
-    <p class="meta"><strong>Last updated:</strong> August 18, 2026</p>
+    <p class="meta"><strong>Last updated:</strong> November 29, 2026</p>
 
     <p>This Privacy Policy explains how <strong>Reviora</strong> ("we", "our", "us"), a mobile
     application provided by <strong>Barbaros İhtiyar</strong> (the "Developer"), collects, uses,
@@ -109,8 +109,23 @@
       <li>Device model and operating system version,</li>
       <li>App version, language and region settings,</li>
       <li>Anonymized crash and error logs,</li>
-      <li>Aggregated usage events (e.g. which features are used) to improve the app.</li>
+      <li>Aggregated usage events (e.g. which features are used) to improve the app,</li>
+      <li>A push notification token, if you allow notifications, so we can send you
+        result-ready and other app notifications. You can turn notifications off at any time
+        in your device settings.</li>
     </ul>
+
+    <h3>1.5. Sharing &amp; Shared Albums</h3>
+    <p>Some features let you share content with other people, but only when you choose to:</p>
+    <ul>
+      <li><strong>Share links:</strong> if you share a result, we create a link to a web page
+        that shows that result. Anyone who has the link can view it.</li>
+      <li><strong>Shared albums:</strong> if you create a shared album and invite people, or
+        join an album through an invite, the photos added to that album are visible to its
+        members.</li>
+    </ul>
+    <p>Nothing is shared unless you take one of these actions. You can remove photos you
+    added, leave an album, or delete your content at any time from within the app.</p>
 
     <hr>
 
@@ -161,9 +176,10 @@
     <table>
       <tr><th>Provider</th><th>Purpose</th><th>Data involved</th></tr>
       <tr><td>Cloud storage (Cloudflare R2)</td><td>Store input/output images</td><td>Your photos, account identifier</td></tr>
-      <tr><td>Replicate, Inc.</td><td>Run AI models for the photo feature you request, only after your explicit consent</td><td>The selected photo or a time-limited secure link to that photo</td></tr>
+      <tr><td>Replicate, Inc.</td><td>Run AI models for the photo feature you request (including language models such as OpenAI models hosted on Replicate, used to analyze the photo), only after your explicit consent</td><td>The selected photo or a time-limited secure link to that photo</td></tr>
       <tr><td>RevenueCat</td><td>Subscription management</td><td>Subscription status, purchase identifiers</td></tr>
       <tr><td>Apple App Store / Google Play</td><td>Payments &amp; distribution</td><td>Billing handled by the store</td></tr>
+      <tr><td>Google Firebase (Analytics, Crashlytics, Cloud Messaging)</td><td>Aggregated usage analytics, crash reports and push notifications</td><td>App instance identifier, device and app information, usage events, crash logs, push token; never your photos</td></tr>
       <tr><td>Google AdMob</td><td>In-app advertising</td><td>Advertising identifier (only with your tracking permission); never your photos</td></tr>
     </table>
     <p>We do not sell your personal data. We require service providers that process personal data
@@ -173,9 +189,14 @@
     <hr>
 
     <h2>6. Face Data</h2>
-    <p>Reviora does <strong>not</strong> collect, store, or use biometric identifiers or facial
-    recognition data. The app does not perform face detection or facial mapping, and it does not
-    extract facial geometry, faceprints, or any data that could be used to identify a person.</p>
+    <p>Reviora does <strong>not</strong> perform facial recognition and does <strong>not</strong>
+    collect or store biometric identifiers. It does not create faceprints or any data used to
+    identify who a person is.</p>
+    <p>To analyze a photo and choose the right enhancement, our own server may run automated
+    <strong>face detection</strong> on the photo you selected. This only finds the approximate
+    position of faces in the image (a rectangle). It runs on our server, is not sent to Replicate
+    or any other third party, does not identify anyone, and the detected positions are used only
+    for that request and are not stored as biometric data.</p>
     <p>Photos you select may contain faces. These photos are processed solely to perform the
     enhancement you request (for example photo restoration, colorization, or face retouching).
     Processing is performed by our AI provider, <strong>Replicate, Inc.</strong> (USA), only
