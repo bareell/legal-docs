@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy · CoParents</title>
+    <meta name="description" content="Privacy Policy for CoParents." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #0f1418;
+        --card: rgba(255, 255, 255, 0.035);
+        --txt: #ece6f7;
+        --muted: #a79fbe;
+        --gold: #5fb3a1;
+        --violet: #c79be0;
+        --stroke: rgba(255, 255, 255, 0.09);
+        --note: rgba(232, 138, 168, 0.07);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg: #fbf3f5;
+          --card: #fffdf9;
+          --txt: #2a2238;
+          --muted: #6b6280;
+          --gold: #2f7d6d;
+          --violet: #6a4bb8;
+          --stroke: rgba(42, 34, 56, 0.1);
+          --note: rgba(184, 69, 106, 0.08);
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        font-family:
+          Manrope,
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          Segoe UI,
+          Roboto,
+          sans-serif;
+        color: var(--txt);
+        line-height: 1.7;
+        background:
+          radial-gradient(
+            1000px 520px at 85% -10%,
+            rgba(155, 123, 224, 0.16),
+            transparent 60%
+          ),
+          radial-gradient(
+            800px 480px at -10% 0%,
+            rgba(232, 138, 168, 0.1),
+            transparent 60%
+          ),
+          var(--bg);
+        min-height: 100vh;
+      }
+      .wrap {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: clamp(20px, 5vw, 56px) 16px 48px;
+      }
+      .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 14px;
+        border: 1px solid var(--stroke);
+        border-radius: 999px;
+        font-weight: 700;
+        background: var(--card);
+        text-decoration: none;
+        color: var(--txt);
+      }
+      .star {
+        color: var(--gold);
+        font-size: 15px;
+      }
+      .lang {
+        display: inline-flex;
+        border: 1px solid var(--stroke);
+        border-radius: 999px;
+        overflow: hidden;
+        background: var(--card);
+      }
+      .lang button {
+        border: 0;
+        background: none;
+        color: var(--muted);
+        font:
+          600 13px Manrope,
+          system-ui,
+          sans-serif;
+        padding: 8px 14px;
+        cursor: pointer;
+      }
+      .lang button[aria-pressed="true"] {
+        background: var(--gold);
+        color: #1a1326;
+      }
+      h1,
+      h2 {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        letter-spacing: -0.01em;
+      }
+      h1 {
+        font-size: clamp(34px, 7vw, 50px);
+        line-height: 1.1;
+        margin: 28px 0 6px;
+        font-weight: 600;
+      }
+      h2 {
+        font-size: clamp(23px, 4vw, 28px);
+        margin: 38px 0 8px;
+        font-weight: 600;
+        color: var(--gold);
+      }
+      h3 {
+        font-size: 16px;
+        margin: 22px 0 4px;
+      }
+      .meta {
+        color: var(--muted);
+        margin: 0 0 20px;
+        font-size: 14px;
+      }
+      a {
+        color: var(--violet);
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--stroke);
+        margin: 30px 0;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin: 6px 0;
+      }
+      .note {
+        border: 1px solid var(--stroke);
+        border-left: 3px solid var(--gold);
+        background: var(--note);
+        padding: 14px 16px;
+        border-radius: 12px;
+        margin: 18px 0;
+      }
+      .toc {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 8px 0 6px;
+      }
+      .toc a {
+        font-size: 13px;
+        text-decoration: none;
+        border: 1px solid var(--stroke);
+        border-radius: 999px;
+        padding: 5px 12px;
+        color: var(--muted);
+        background: var(--card);
+      }
+      .table {
+        overflow-x: auto;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14.5px;
+        margin: 12px 0;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 10px 12px;
+        border: 1px solid var(--stroke);
+        vertical-align: top;
+      }
+      th {
+        background: var(--card);
+      }
+      details {
+        border: 1px solid var(--stroke);
+        border-radius: 14px;
+        background: var(--card);
+        margin: 10px 0;
+        padding: 0 18px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 700;
+        padding: 16px 0;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary::after {
+        content: "+";
+        color: var(--gold);
+        font-size: 20px;
+        line-height: 1;
+      }
+      details[open] summary::after {
+        content: "−";
+      }
+      details > div {
+        padding: 0 0 14px;
+      }
+      .cta {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 12px 20px;
+        border-radius: 999px;
+        background: var(--gold);
+        color: #1a1326;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      footer {
+        color: var(--muted);
+        font-size: 13px;
+        margin-top: 48px;
+        text-align: center;
+      }
+      footer a {
+        color: var(--muted);
+      }
+      [data-l] {
+        display: none;
+      }
+      html[lang="en"] [data-l="en"],
+      html[lang="tr"] [data-l="tr"] {
+        display: block;
+      }
+    </style>
+  </head>
+    <body data-ten="Privacy Policy · CoParents" data-ttr="Gizlilik Politikası · CoParents">
+    <main class="wrap">
+      <div class="top">
+        <span class="badge"><span class="star">◐</span> CoParents</span>
+        <div class="lang" role="group" aria-label="Language">
+          <button data-set="en" aria-pressed="true">EN</button
+          ><button data-set="tr" aria-pressed="false">TR</button>
+        </div>
+      </div>
+      <section data-l="en">
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: December 12, 2026</p>
+<p>This policy explains what data CoParents (the "app"), provided by Barbaros İhtiyar (the "Developer", "we"), collects, why, and what control you have. CoParents helps separated parents share a custody calendar, messages, expenses, handovers and documents about their children.</p><div class="note">We do not sell your data, we show no ads and we do not track you across other apps. Message content, child names, amounts, addresses and coordinates never go to analytics.</div>
+<h2>1. Data we collect</h2>
+<div class="table"><table><tr><th>Category</th><th>Details</th></tr><tr><td>Account</td><td>Name you choose, email address and password (stored as a secure hash), or the identifier from Sign in with Apple or Google; language and time zone. You can also try the app as a guest without an account.</td></tr><tr><td>Family records</td><td>Children you add (name and birth date or age), custody schedule, calendar events, swap requests, agreements and the family members you invite.</td></tr><tr><td>Messages</td><td>Messages and attachments (photos or PDF files, up to 10 MB) you send to the other parent. To keep a reliable record, sent messages cannot be edited or deleted.</td></tr><tr><td>Expenses</td><td>Expenses, split, payment status and, if you add one, a receipt photo taken with the camera or picked from your library. Photos are not saved to your gallery.</td></tr><tr><td>Handover check in</td><td>Only when you tap "I'm here" and allow location: your location at that moment is checked once against the handover point (within 150 m) and the result is added to the handover record. There is no background location tracking and your exact address is not shown to the other parent. You can check in without location.</td></tr><tr><td>Documents</td><td>Files you upload to the shared document vault.</td></tr><tr><td>Device</td><td>Push notification token, app version, platform and operating system version.</td></tr><tr><td>Purchases</td><td>Subscription status and purchase history, handled by RevenueCat.</td></tr><tr><td>Usage and diagnostics</td><td>Pseudonymous app usage events (Firebase Analytics, using a one-way hashed id) and crash reports (Sentry). You can turn analytics off in Settings.</td></tr></table></div><p>Face ID or fingerprint for the app lock is handled by your phone; we never receive biometric data. Adding events to your phone calendar is done on the device. We do not access your contacts, microphone or photo library permissions.</p>
+<h2>2. How we use data</h2>
+<ul><li>To provide the shared calendar, messaging, expenses, check ins, documents and reports to you and the family members you invite.</li><li>To send notifications you rely on, such as handover reminders and replies from the other parent (quiet hours 22:00 to 07:30 are respected).</li><li>To check message tone on our servers (ToneGuard) and suggest calmer wording. This runs with our own rules; message text is not sent to an AI provider.</li><li>To manage subscriptions, prevent abuse, fix bugs and improve the app.</li></ul>
+<h2>3. Who can see your data</h2>
+<p>Records in a family (calendar, messages, expenses, handovers, documents) are visible to the parents and members of that family. Reports you create and share are seen by whoever you share them with. We do not give your data to anyone else except the service providers below and where required by law.</p>
+<h2>4. Service providers</h2>
+<ul><li><strong>Our servers</strong> (rented from a hosting provider) store your account and family records.</li><li><strong>RevenueCat</strong> and <strong>Apple</strong> / <strong>Google</strong> process subscriptions and payments. We never see your card details.</li><li><strong>Google Firebase</strong>: Cloud Messaging delivers push notifications; Analytics receives pseudonymous usage events if analytics is on.</li><li><strong>Sentry</strong> receives crash reports without personal data fields.</li><li><strong>Apple</strong> and <strong>Google</strong> sign in, if you choose to use them.</li></ul>
+<h2>5. Children</h2>
+<p>CoParents is used by parents and is not directed to children. The Kid View shows a child their schedule on a parent's device and never asks for any permission. Information about children is entered by parents and is used only to run the family's records.</p>
+<h2>6. Retention and deletion</h2>
+<p>Your data is kept while your account is active. You can delete your account in <strong>Settings → My account → Delete account</strong>. Your sessions are closed at once and you have 30 days to change your mind by signing in again. After 30 days your personal data is permanently deleted. Messages, expenses and handover records you shared with the other parent remain in their family record, shown as from a deleted user, because they are part of that parent's history. Backups are overwritten within a short period.</p>
+<h2>7. Your rights</h2>
+<p>Depending on where you live (for example GDPR in the EEA/UK or KVKK in Türkiye), you can access, correct, export, delete or object to the use of your data. Use <strong>Settings → Download my data</strong> to export, or email us. You can also complain to your local data protection authority.</p>
+<h2>8. Security</h2>
+<p>Data is sent over encrypted connections (HTTPS). Access to records is limited to the members of each family. No system is perfectly secure, but we work to protect your data.</p>
+<h2>9. Changes</h2>
+<p>We may update this policy. The date at the top shows the latest version; important changes will be announced in the app.</p>
+<h2>10. Contact</h2>
+<p>Barbaros İhtiyar, Istanbul, Türkiye<br /><a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a></p>
+
+      </section>
+      <section data-l="tr">
+<h1>Gizlilik Politikası</h1>
+<p class="meta">Son güncelleme: 12 Aralık 2026</p>
+<p>Bu politika, Barbaros İhtiyar ("Geliştirici", "biz") tarafından sunulan CoParents uygulamasının hangi verileri neden topladığını ve sizin ne kontrolünüz olduğunu açıklar. CoParents, ayrı yaşayan ebeveynlerin çocukları için ortak takvim, mesaj, harcama, teslim ve belge paylaşmasına yardımcı olur.</p><div class="note">Verilerinizi satmayız, reklam göstermeyiz, sizi başka uygulamalarda izlemeyiz. Mesaj içeriği, çocuk adı, tutarlar, adres ve koordinat analitiğe asla gönderilmez.</div>
+<h2>1. Topladığımız veriler</h2>
+<div class="table"><table><tr><th>Kategori</th><th>Ayrıntı</th></tr><tr><td>Hesap</td><td>Seçtiğiniz ad, e-posta adresi ve parola (güvenli özet olarak saklanır) ya da Apple veya Google ile girişten gelen kimlik; dil ve saat dilimi. Uygulamayı hesapsız misafir olarak da deneyebilirsiniz.</td></tr><tr><td>Aile kayıtları</td><td>Eklediğiniz çocuklar (ad ve doğum tarihi veya yaş), velayet takvimi, etkinlikler, takas talepleri, anlaşmalar ve davet ettiğiniz aile üyeleri.</td></tr><tr><td>Mesajlar</td><td>Diğer ebeveyne gönderdiğiniz mesajlar ve ekler (fotoğraf veya PDF, en fazla 10 MB). Güvenilir kayıt için gönderilen mesajlar düzenlenemez ve silinemez.</td></tr><tr><td>Harcamalar</td><td>Harcamalar, paylaşım oranı, ödeme durumu ve eklerseniz kamerayla çekilen veya galeriden seçilen fiş fotoğrafı. Fotoğraflar galerinize kaydedilmez.</td></tr><tr><td>Teslim check-in</td><td>Yalnızca "Geldim"e bastığınızda ve konuma izin verdiğinizde: o anki konumunuz bir kez teslim noktasına (150 m) yakınlık için kontrol edilir ve sonuç teslim kaydına eklenir. Arka planda konum takibi yoktur, tam adresiniz diğer ebeveyne gösterilmez. Konumsuz check-in de yapabilirsiniz.</td></tr><tr><td>Belgeler</td><td>Ortak belge kasasına yüklediğiniz dosyalar.</td></tr><tr><td>Cihaz</td><td>Bildirim jetonu, uygulama sürümü, platform ve işletim sistemi sürümü.</td></tr><tr><td>Satın almalar</td><td>RevenueCat üzerinden abonelik durumu ve satın alma geçmişi.</td></tr><tr><td>Kullanım ve teşhis</td><td>Takma adlı kullanım olayları (Firebase Analytics, geri çevrilemez özet kimlikle) ve çökme raporları (Sentry). Analitiği Ayarlar'dan kapatabilirsiniz.</td></tr></table></div><p>Uygulama kilidi için Face ID veya parmak izi telefonunuzda işlenir; biyometrik veri bize ulaşmaz. Telefon takvimine ekleme cihazda yapılır. Kişilerinize, mikrofona veya fotoğraf kitaplığı iznine erişmeyiz.</p>
+<h2>2. Verileri nasıl kullanırız</h2>
+<ul><li>Ortak takvim, mesajlaşma, harcama, check-in, belge ve raporları size ve davet ettiğiniz aile üyelerine sunmak için.</li><li>Teslim hatırlatmaları ve diğer ebeveynin yanıtları gibi bildirimleri göndermek için (22:00 ile 07:30 arası sessiz saatlere uyulur).</li><li>Mesaj üslubunu sunucularımızda kontrol edip (ToneGuard) daha sakin bir ifade önermek için. Bu kendi kurallarımızla çalışır; mesaj metni bir yapay zekâ sağlayıcısına gönderilmez.</li><li>Abonelikleri yönetmek, kötüye kullanımı önlemek, hataları gidermek ve uygulamayı geliştirmek için.</li></ul>
+<h2>3. Verilerinizi kim görür</h2>
+<p>Bir ailedeki kayıtlar (takvim, mesaj, harcama, teslim, belge) o ailenin ebeveynleri ve üyeleri tarafından görülür. Oluşturup paylaştığınız raporları, paylaştığınız kişiler görür. Aşağıdaki hizmet sağlayıcılar ve yasal zorunluluklar dışında verilerinizi kimseye vermeyiz.</p>
+<h2>4. Hizmet sağlayıcılar</h2>
+<ul><li><strong>Sunucularımız</strong> (bir barındırma sağlayıcısından kiralanır) hesabınızı ve aile kayıtlarınızı saklar.</li><li><strong>RevenueCat</strong> ile <strong>Apple</strong> / <strong>Google</strong> abonelik ve ödemeleri işler. Kart bilgilerinizi asla görmeyiz.</li><li><strong>Google Firebase</strong>: Cloud Messaging bildirimleri iletir; analitik açıksa Analytics takma adlı kullanım olaylarını alır.</li><li><strong>Sentry</strong> kişisel veri alanları olmadan çökme raporlarını alır.</li><li>Tercih ederseniz <strong>Apple</strong> ve <strong>Google</strong> ile giriş.</li></ul>
+<h2>5. Çocuklar</h2>
+<p>CoParents ebeveynler tarafından kullanılır ve çocuklara yönelik değildir. Çocuk görünümü, çocuğa programını bir ebeveynin cihazında gösterir ve hiçbir izin istemez. Çocuklarla ilgili bilgiler ebeveynlerce girilir ve yalnızca ailenin kayıtlarını yürütmek için kullanılır.</p>
+<h2>6. Saklama ve silme</h2>
+<p>Verileriniz hesabınız açık olduğu sürece saklanır. Hesabınızı <strong>Ayarlar → Hesabım → Hesabı sil</strong> yolundan silebilirsiniz. Oturumlarınız hemen kapanır ve yeniden giriş yaparak 30 gün içinde vazgeçebilirsiniz. 30 günün sonunda kişisel verileriniz kalıcı olarak silinir. Diğer ebeveynle paylaştığınız mesaj, harcama ve teslim kayıtları onun geçmişinin parçası olduğu için ailenin kaydında "silinmiş kullanıcı" olarak kalır. Yedekler kısa süre içinde üzerine yazılır.</p>
+<h2>7. Haklarınız</h2>
+<p>Yaşadığınız yere göre (ör. KVKK veya AEA/Birleşik Krallık'ta GDPR) verilerinize erişme, düzeltme, dışa aktarma, silme ve işlenmesine itiraz etme haklarınız vardır. Dışa aktarmak için <strong>Ayarlar → Verilerimi indir</strong> yolunu kullanın veya bize yazın. Ayrıca yerel veri koruma otoritesine şikâyette bulunabilirsiniz.</p>
+<h2>8. Güvenlik</h2>
+<p>Veriler şifreli bağlantılarla (HTTPS) iletilir. Kayıtlara erişim her ailenin üyeleriyle sınırlıdır. Hiçbir sistem kusursuz değildir ama verilerinizi korumak için çalışırız.</p>
+<h2>9. Değişiklikler</h2>
+<p>Bu politikayı güncelleyebiliriz. Üstteki tarih son sürümü gösterir; önemli değişiklikler uygulamada duyurulur.</p>
+<h2>10. İletişim</h2>
+<p>Barbaros İhtiyar, İstanbul, Türkiye<br /><a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a></p>
+
+      </section>
+      <footer>
+        <a href="coparents-app-privacy.html">Privacy</a> ·
+        <a href="coparents-app-terms.html">Terms</a> ·
+        <a href="coparents-app-support.html">Help &amp; FAQ</a><br />© 2026
+        Barbaros İhtiyar ·
+        <a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a>
+      </footer>
+    </main>
+    <script>
+      (function () {
+        var q = new URLSearchParams(location.search).get("lang");
+        var l =
+          q ||
+          ((navigator.language || "en").toLowerCase().indexOf("tr") === 0
+            ? "tr"
+            : "en");
+        function set(x) {
+          document.documentElement.lang = x;
+          document.querySelectorAll(".lang button").forEach(function (b) {
+            b.setAttribute("aria-pressed", b.dataset.set === x);
+          });
+          document.title = document.body.dataset["t" + x];
+        }
+        document.querySelectorAll(".lang button").forEach(function (b) {
+          b.onclick = function () {
+            set(b.dataset.set);
+          };
+        });
+        set(l === "tr" ? "tr" : "en");
+      })();
+    </script>
+  </body>
+</html>

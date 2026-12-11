@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy · LittleVoice</title>
+    <meta name="description" content="Privacy Policy for LittleVoice." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #151022;
+        --card: rgba(255, 255, 255, 0.035);
+        --txt: #ece6f7;
+        --muted: #a79fbe;
+        --gold: #f2a65a;
+        --violet: #c79be0;
+        --stroke: rgba(255, 255, 255, 0.09);
+        --note: rgba(232, 138, 168, 0.07);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg: #fbf3f5;
+          --card: #fffdf9;
+          --txt: #2a2238;
+          --muted: #6b6280;
+          --gold: #b8621c;
+          --violet: #6a4bb8;
+          --stroke: rgba(42, 34, 56, 0.1);
+          --note: rgba(184, 69, 106, 0.08);
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        font-family:
+          Manrope,
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          Segoe UI,
+          Roboto,
+          sans-serif;
+        color: var(--txt);
+        line-height: 1.7;
+        background:
+          radial-gradient(
+            1000px 520px at 85% -10%,
+            rgba(155, 123, 224, 0.16),
+            transparent 60%
+          ),
+          radial-gradient(
+            800px 480px at -10% 0%,
+            rgba(232, 138, 168, 0.1),
+            transparent 60%
+          ),
+          var(--bg);
+        min-height: 100vh;
+      }
+      .wrap {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: clamp(20px, 5vw, 56px) 16px 48px;
+      }
+      .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 14px;
+        border: 1px solid var(--stroke);
+        border-radius: 999px;
+        font-weight: 700;
+        background: var(--card);
+        text-decoration: none;
+        color: var(--txt);
+      }
+      .star {
+        color: var(--gold);
+        font-size: 15px;
+      }
+      .lang {
+        display: inline-flex;
+        border: 1px solid var(--stroke);
+        border-radius: 999px;
+        overflow: hidden;
+        background: var(--card);
+      }
+      .lang button {
+        border: 0;
+        background: none;
+        color: var(--muted);
+        font:
+          600 13px Manrope,
+          system-ui,
+          sans-serif;
+        padding: 8px 14px;
+        cursor: pointer;
+      }
+      .lang button[aria-pressed="true"] {
+        background: var(--gold);
+        color: #1a1326;
+      }
+      h1,
+      h2 {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        letter-spacing: -0.01em;
+      }
+      h1 {
+        font-size: clamp(34px, 7vw, 50px);
+        line-height: 1.1;
+        margin: 28px 0 6px;
+        font-weight: 600;
+      }
+      h2 {
+        font-size: clamp(23px, 4vw, 28px);
+        margin: 38px 0 8px;
+        font-weight: 600;
+        color: var(--gold);
+      }
+      h3 {
+        font-size: 16px;
+        margin: 22px 0 4px;
+      }
+      .meta {
+        color: var(--muted);
+        margin: 0 0 20px;
+        font-size: 14px;
+      }
+      a {
+        color: var(--violet);
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--stroke);
+        margin: 30px 0;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin: 6px 0;
+      }
+      .note {
+        border: 1px solid var(--stroke);
+        border-left: 3px solid var(--gold);
+        background: var(--note);
+        padding: 14px 16px;
+        border-radius: 12px;
+        margin: 18px 0;
+      }
+      .toc {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 8px 0 6px;
+      }
+      .toc a {
+        font-size: 13px;
+        text-decoration: none;
+        border: 1px solid var(--stroke);
+        border-radius: 999px;
+        padding: 5px 12px;
+        color: var(--muted);
+        background: var(--card);
+      }
+      .table {
+        overflow-x: auto;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14.5px;
+        margin: 12px 0;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 10px 12px;
+        border: 1px solid var(--stroke);
+        vertical-align: top;
+      }
+      th {
+        background: var(--card);
+      }
+      details {
+        border: 1px solid var(--stroke);
+        border-radius: 14px;
+        background: var(--card);
+        margin: 10px 0;
+        padding: 0 18px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 700;
+        padding: 16px 0;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary::after {
+        content: "+";
+        color: var(--gold);
+        font-size: 20px;
+        line-height: 1;
+      }
+      details[open] summary::after {
+        content: "−";
+      }
+      details > div {
+        padding: 0 0 14px;
+      }
+      .cta {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 12px 20px;
+        border-radius: 999px;
+        background: var(--gold);
+        color: #1a1326;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      footer {
+        color: var(--muted);
+        font-size: 13px;
+        margin-top: 48px;
+        text-align: center;
+      }
+      footer a {
+        color: var(--muted);
+      }
+      [data-l] {
+        display: none;
+      }
+      html[lang="en"] [data-l="en"],
+      html[lang="tr"] [data-l="tr"] {
+        display: block;
+      }
+    </style>
+  </head>
+    <body data-ten="Privacy Policy · LittleVoice" data-ttr="Gizlilik Politikası · LittleVoice">
+    <main class="wrap">
+      <div class="top">
+        <span class="badge"><span class="star">♪</span> LittleVoice</span>
+        <div class="lang" role="group" aria-label="Language">
+          <button data-set="en" aria-pressed="true">EN</button
+          ><button data-set="tr" aria-pressed="false">TR</button>
+        </div>
+      </div>
+      <section data-l="en">
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: December 12, 2026</p>
+<p>This policy explains how LittleVoice (the "app"), provided by Barbaros İhtiyar (the "Developer", "we"), handles data. LittleVoice is a speech practice game for young children, set up and managed by a parent.</p><div class="note"><strong>Your child's voice stays on the phone.</strong> Speech is recognised with the phone's own on-device speech recognition; audio is never sent to us or to Apple or Google for recognition. The camera (Mirror mode) is only a live preview and is never recorded. There are no ads, no tracking and no third-party analytics or crash reporting SDKs in the app.</div>
+<h2>1. Data we collect</h2>
+<div class="table"><table><tr><th>Category</th><th>Details</th></tr><tr><td>Parent account (optional)</td><td>You can use the app as a guest; then data stays on the device. If you create a parent account with Sign in with Apple or Google, we receive the account identifier and, if shared, your email address, plus confirmation that you are an adult, consent date and version, marketing choice, language, country, time zone and platform. There is no password and no account is created for the child.</td></tr><tr><td>Child profile</td><td>A nickname and an age range only. No full name, photo, birth date or contact details.</td></tr><tr><td>Practice progress</td><td>Sessions, scores, stars, levels and rewards, backed up to your parent account so they are not lost.</td></tr><tr><td>Voice</td><td>Processed in memory on the device and not saved by default. If a parent turns on "Keep recordings", recordings are stored encrypted on the device for 7 days. Voice samples are uploaded only if a parent picks them one by one to share with a therapist (see below).</td></tr><tr><td>Device</td><td>Push notification token (for parent reminders), app version and operating system.</td></tr><tr><td>Purchases</td><td>Subscription status and purchase history, handled by RevenueCat.</td></tr><tr><td>App usage</td><td>A small set of events sent to our own server with a random install id (for example "session completed" and the age range). Voice, transcripts, the words said, the child's nickname and photos are never included. Anonymous crash reports also go to our own system.</td></tr></table></div>
+<h2>2. How we use data</h2>
+<ul><li>To run practice sessions, scoring and progress for your child.</li><li>To back up and sync progress for a parent account.</li><li>To send parent reminders and therapist homework notifications (never after 20:30).</li><li>To manage subscriptions, keep the service secure and improve the app.</li></ul><p>We never use data for advertising, profiling or selling.</p>
+<h2>3. Sharing with a therapist</h2>
+<p>With LittleVoice Plus or Family, a parent can create a therapist code (LV-XXXX). The therapist sees only the nickname, age range and progress, and the voice samples the parent picked one by one. Codes close after 90 days, shared voice samples are deleted from our servers after 30 days, and you can stop sharing at any time. PDF reports contain no voice recordings.</p>
+<h2>4. Service providers</h2>
+<ul><li><strong>Our servers</strong> (rented from a hosting provider) store parent accounts, child profiles, progress and app events.</li><li><strong>RevenueCat</strong> and <strong>Apple</strong> / <strong>Google</strong> process subscriptions and payments. We never see your card details.</li><li><strong>Google Firebase Cloud Messaging</strong> delivers push notifications to the parent.</li><li><strong>Apple</strong> and <strong>Google</strong> sign in, if you create a parent account.</li></ul>
+<h2>5. Children's privacy</h2>
+<p>LittleVoice is designed for children and follows the Apple Kids category rules and children's privacy laws such as COPPA (US), GDPR-K (EEA/UK) and KVKK (Türkiye). A parent sets up the app and gives consent. Purchases, settings, permission requests and outside links are behind a parent gate that young children cannot pass. We collect only the minimum needed to run the app; we do not knowingly collect personal information from children beyond a nickname and age range entered by the parent. No advertising identifier (IDFA/GAID) is collected and App Tracking Transparency is never requested.</p>
+<h2>6. Retention and deletion</h2>
+<p>Data is kept while the parent account exists. Raw app events are combined into daily totals after 13 months. A parent can delete everything with <strong>Settings → Delete all data</strong> (behind the parent gate): the parent account, child profiles, sessions, shares, shared voice samples and devices are deleted from our servers at once, and any remaining copies (such as backups) are removed within 30 days. Deleting the app removes data stored only on the device.</p>
+<h2>7. Parental rights</h2>
+<p>Parents can review, correct, export or delete their child's information, and withdraw consent, at any time by using the app or emailing us. You can also complain to your local data protection authority.</p>
+<h2>8. Security</h2>
+<p>Data is sent over encrypted connections (HTTPS); on-device recordings are encrypted. Access to our systems is restricted.</p>
+<h2>9. Changes</h2>
+<p>We may update this policy. The date at the top shows the latest version; important changes will be shown to the parent in the app.</p>
+<h2>10. Contact</h2>
+<p>Barbaros İhtiyar, Istanbul, Türkiye<br /><a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a></p>
+
+      </section>
+      <section data-l="tr">
+<h1>Gizlilik Politikası</h1>
+<p class="meta">Son güncelleme: 12 Aralık 2026</p>
+<p>Bu politika, Barbaros İhtiyar ("Geliştirici", "biz") tarafından sunulan LittleVoice uygulamasının verileri nasıl işlediğini açıklar. LittleVoice, küçük çocuklar için bir ebeveyn tarafından kurulan ve yönetilen konuşma pratiği oyunudur.</p><div class="note"><strong>Çocuğunuzun sesi telefonda kalır.</strong> Konuşma, telefonun kendi cihaz içi konuşma tanımasıyla tanınır; ses tanıma için bize, Apple'a veya Google'a gönderilmez. Kamera (Ayna modu) yalnızca canlı önizlemedir, asla kaydedilmez. Uygulamada reklam, izleme, üçüncü taraf analitik veya çökme raporlama SDK'sı yoktur.</div>
+<h2>1. Topladığımız veriler</h2>
+<div class="table"><table><tr><th>Kategori</th><th>Ayrıntı</th></tr><tr><td>Ebeveyn hesabı (isteğe bağlı)</td><td>Uygulamayı misafir olarak kullanabilirsiniz; bu durumda veriler cihazda kalır. Apple veya Google ile ebeveyn hesabı oluşturursanız hesap kimliğini ve paylaşılırsa e-posta adresinizi, ayrıca yetişkin olduğunuzun onayını, onay tarihi ve sürümünü, pazarlama tercihinizi, dil, ülke, saat dilimi ve platform bilgisini alırız. Parola yoktur ve çocuk için hesap açılmaz.</td></tr><tr><td>Çocuk profili</td><td>Yalnızca bir takma ad ve yaş aralığı. Tam ad, fotoğraf, doğum tarihi veya iletişim bilgisi yok.</td></tr><tr><td>Pratik ilerlemesi</td><td>Seanslar, puanlar, yıldızlar, seviyeler ve ödüller; kaybolmasın diye ebeveyn hesabınıza yedeklenir.</td></tr><tr><td>Ses</td><td>Cihazda bellekte işlenir, varsayılan olarak kaydedilmez. Ebeveyn "Kayıtları sakla"yı açarsa kayıtlar cihazda şifreli olarak 7 gün saklanır. Ses örnekleri yalnızca ebeveyn bunları tek tek seçip terapistle paylaşırsa yüklenir (aşağıya bakın).</td></tr><tr><td>Cihaz</td><td>Bildirim jetonu (ebeveyn hatırlatmaları için), uygulama sürümü ve işletim sistemi.</td></tr><tr><td>Satın almalar</td><td>RevenueCat üzerinden abonelik durumu ve satın alma geçmişi.</td></tr><tr><td>Uygulama kullanımı</td><td>Rastgele kurulum kimliğiyle kendi sunucumuza giden küçük bir olay kümesi (ör. "seans tamamlandı" ve yaş aralığı). Ses, transkript, söylenen kelimeler, çocuğun takma adı ve fotoğraflar asla dahil edilmez. Anonim çökme raporları da kendi sistemimize gider.</td></tr></table></div>
+<h2>2. Verileri nasıl kullanırız</h2>
+<ul><li>Çocuğunuz için pratik seanslarını, puanlamayı ve ilerlemeyi yürütmek için.</li><li>Ebeveyn hesabında ilerlemeyi yedeklemek ve eşitlemek için.</li><li>Ebeveyn hatırlatmaları ve terapist ödevi bildirimleri göndermek için (20:30'dan sonra asla).</li><li>Abonelikleri yönetmek, hizmeti güvende tutmak ve uygulamayı geliştirmek için.</li></ul><p>Verileri asla reklam, profilleme veya satış için kullanmayız.</p>
+<h2>3. Terapistle paylaşım</h2>
+<p>LittleVoice Plus veya Family ile ebeveyn bir terapist kodu (LV-XXXX) oluşturabilir. Terapist yalnızca takma adı, yaş aralığını, ilerlemeyi ve ebeveynin tek tek seçtiği ses örneklerini görür. Kodlar 90 gün sonra kapanır, paylaşılan ses örnekleri 30 gün sonra sunucularımızdan silinir ve paylaşımı istediğiniz an durdurabilirsiniz. PDF raporlarda ses kaydı yoktur.</p>
+<h2>4. Hizmet sağlayıcılar</h2>
+<ul><li><strong>Sunucularımız</strong> (bir barındırma sağlayıcısından kiralanır) ebeveyn hesaplarını, çocuk profillerini, ilerlemeyi ve uygulama olaylarını saklar.</li><li><strong>RevenueCat</strong> ile <strong>Apple</strong> / <strong>Google</strong> abonelik ve ödemeleri işler. Kart bilgilerinizi asla görmeyiz.</li><li><strong>Google Firebase Cloud Messaging</strong> ebeveyne bildirimleri iletir.</li><li>Ebeveyn hesabı oluşturursanız <strong>Apple</strong> ve <strong>Google</strong> ile giriş.</li></ul>
+<h2>5. Çocukların gizliliği</h2>
+<p>LittleVoice çocuklar için tasarlanmıştır; Apple Çocuklar kategorisi kurallarına ve COPPA (ABD), GDPR-K (AEA/Birleşik Krallık) ve KVKK (Türkiye) gibi çocuk gizliliği mevzuatına uyar. Uygulamayı ebeveyn kurar ve onay verir. Satın almalar, ayarlar, izin istekleri ve dış bağlantılar küçük çocukların geçemeyeceği bir ebeveyn kapısının arkasındadır. Yalnızca uygulamanın çalışması için gereken asgari veriyi toplarız; ebeveynin girdiği takma ad ve yaş aralığı dışında çocuklardan bilerek kişisel bilgi toplamayız. Reklam kimliği (IDFA/GAID) toplanmaz ve Uygulama İzleme Şeffaflığı izni asla istenmez.</p>
+<h2>6. Saklama ve silme</h2>
+<p>Veriler ebeveyn hesabı var olduğu sürece saklanır. Ham uygulama olayları 13 ay sonra günlük toplamlara dönüştürülür. Ebeveyn <strong>Ayarlar → Tüm verileri sil</strong> (ebeveyn kapısının arkasında) ile her şeyi silebilir: ebeveyn hesabı, çocuk profilleri, seanslar, paylaşımlar, paylaşılan ses örnekleri ve cihazlar sunucularımızdan hemen silinir, kalan kopyalar (ör. yedekler) 30 gün içinde kaldırılır. Uygulamayı silmek yalnızca cihazda tutulan verileri siler.</p>
+<h2>7. Ebeveyn hakları</h2>
+<p>Ebeveynler çocuklarının bilgilerini istedikleri zaman uygulamadan veya bize yazarak inceleyebilir, düzeltebilir, dışa aktarabilir, silebilir ve onaylarını geri çekebilir. Ayrıca yerel veri koruma otoritesine şikâyette bulunabilirsiniz.</p>
+<h2>8. Güvenlik</h2>
+<p>Veriler şifreli bağlantılarla (HTTPS) iletilir; cihazdaki kayıtlar şifrelidir. Sistemlerimize erişim kısıtlıdır.</p>
+<h2>9. Değişiklikler</h2>
+<p>Bu politikayı güncelleyebiliriz. Üstteki tarih son sürümü gösterir; önemli değişiklikler uygulamada ebeveyne gösterilir.</p>
+<h2>10. İletişim</h2>
+<p>Barbaros İhtiyar, İstanbul, Türkiye<br /><a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a></p>
+
+      </section>
+      <footer>
+        <a href="littlevoice-app-privacy.html">Privacy</a> ·
+        <a href="littlevoice-app-terms.html">Terms</a> ·
+        <a href="littlevoice-app-support.html">Help &amp; FAQ</a><br />© 2026
+        Barbaros İhtiyar ·
+        <a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a>
+      </footer>
+    </main>
+    <script>
+      (function () {
+        var q = new URLSearchParams(location.search).get("lang");
+        var l =
+          q ||
+          ((navigator.language || "en").toLowerCase().indexOf("tr") === 0
+            ? "tr"
+            : "en");
+        function set(x) {
+          document.documentElement.lang = x;
+          document.querySelectorAll(".lang button").forEach(function (b) {
+            b.setAttribute("aria-pressed", b.dataset.set === x);
+          });
+          document.title = document.body.dataset["t" + x];
+        }
+        document.querySelectorAll(".lang button").forEach(function (b) {
+          b.onclick = function () {
+            set(b.dataset.set);
+          };
+        });
+        set(l === "tr" ? "tr" : "en");
+      })();
+    </script>
+  </body>
+</html>

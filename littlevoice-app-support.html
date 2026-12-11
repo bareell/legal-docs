@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Help &amp; FAQ · LittleVoice</title>
+    <meta name="description" content="Help, FAQ and contact for LittleVoice." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #151022;
+        --card: rgba(255, 255, 255, 0.035);
+        --txt: #ece6f7;
+        --muted: #a79fbe;
+        --gold: #f2a65a;
+        --violet: #c79be0;
+        --stroke: rgba(255, 255, 255, 0.09);
+        --note: rgba(232, 138, 168, 0.07);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg: #fbf3f5;
+          --card: #fffdf9;
+          --txt: #2a2238;
+          --muted: #6b6280;
+          --gold: #b8621c;
+          --violet: #6a4bb8;
+          --stroke: rgba(42, 34, 56, 0.1);
+          --note: rgba(184, 69, 106, 0.08);
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        font-family:
+          Manrope,
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          Segoe UI,
+          Roboto,
+          sans-serif;
+        color: var(--txt);
+        line-height: 1.7;
+        background:
+          radial-gradient(
+            1000px 520px at 85% -10%,
+            rgba(155, 123, 224, 0.16),
+            transparent 60%
+          ),
+          radial-gradient(
+            800px 480px at -10% 0%,
+            rgba(232, 138, 168, 0.1),
+            transparent 60%
+          ),
+          var(--bg);
+        min-height: 100vh;
+      }
+      .wrap {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: clamp(20px, 5vw, 56px) 16px 48px;
+      }
+      .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 14px;
+        border: 1px solid var(--stroke);
+        border-radius: 999px;
+        font-weight: 700;
+        background: var(--card);
+        text-decoration: none;
+        color: var(--txt);
+      }
+      .star {
+        color: var(--gold);
+        font-size: 15px;
+      }
+      .lang {
+        display: inline-flex;
+        border: 1px solid var(--stroke);
+        border-radius: 999px;
+        overflow: hidden;
+        background: var(--card);
+      }
+      .lang button {
+        border: 0;
+        background: none;
+        color: var(--muted);
+        font:
+          600 13px Manrope,
+          system-ui,
+          sans-serif;
+        padding: 8px 14px;
+        cursor: pointer;
+      }
+      .lang button[aria-pressed="true"] {
+        background: var(--gold);
+        color: #1a1326;
+      }
+      h1,
+      h2 {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        letter-spacing: -0.01em;
+      }
+      h1 {
+        font-size: clamp(34px, 7vw, 50px);
+        line-height: 1.1;
+        margin: 28px 0 6px;
+        font-weight: 600;
+      }
+      h2 {
+        font-size: clamp(23px, 4vw, 28px);
+        margin: 38px 0 8px;
+        font-weight: 600;
+        color: var(--gold);
+      }
+      h3 {
+        font-size: 16px;
+        margin: 22px 0 4px;
+      }
+      .meta {
+        color: var(--muted);
+        margin: 0 0 20px;
+        font-size: 14px;
+      }
+      a {
+        color: var(--violet);
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--stroke);
+        margin: 30px 0;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin: 6px 0;
+      }
+      .note {
+        border: 1px solid var(--stroke);
+        border-left: 3px solid var(--gold);
+        background: var(--note);
+        padding: 14px 16px;
+        border-radius: 12px;
+        margin: 18px 0;
+      }
+      .toc {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 8px 0 6px;
+      }
+      .toc a {
+        font-size: 13px;
+        text-decoration: none;
+        border: 1px solid var(--stroke);
+        border-radius: 999px;
+        padding: 5px 12px;
+        color: var(--muted);
+        background: var(--card);
+      }
+      .table {
+        overflow-x: auto;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14.5px;
+        margin: 12px 0;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 10px 12px;
+        border: 1px solid var(--stroke);
+        vertical-align: top;
+      }
+      th {
+        background: var(--card);
+      }
+      details {
+        border: 1px solid var(--stroke);
+        border-radius: 14px;
+        background: var(--card);
+        margin: 10px 0;
+        padding: 0 18px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 700;
+        padding: 16px 0;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary::after {
+        content: "+";
+        color: var(--gold);
+        font-size: 20px;
+        line-height: 1;
+      }
+      details[open] summary::after {
+        content: "−";
+      }
+      details > div {
+        padding: 0 0 14px;
+      }
+      .cta {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 12px 20px;
+        border-radius: 999px;
+        background: var(--gold);
+        color: #1a1326;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      footer {
+        color: var(--muted);
+        font-size: 13px;
+        margin-top: 48px;
+        text-align: center;
+      }
+      footer a {
+        color: var(--muted);
+      }
+      [data-l] {
+        display: none;
+      }
+      html[lang="en"] [data-l="en"],
+      html[lang="tr"] [data-l="tr"] {
+        display: block;
+      }
+    </style>
+  </head>
+    <body data-ten="Help &amp; FAQ · LittleVoice" data-ttr="Yardım ve SSS · LittleVoice">
+    <main class="wrap">
+      <div class="top">
+        <span class="badge"><span class="star">♪</span> LittleVoice</span>
+        <div class="lang" role="group" aria-label="Language">
+          <button data-set="en" aria-pressed="true">EN</button
+          ><button data-set="tr" aria-pressed="false">TR</button>
+        </div>
+      </div>
+      <section data-l="en">
+<h1>Help &amp; FAQ</h1>
+<p class="meta">Answers to common questions about LittleVoice.</p>
+<h2>Privacy and safety</h2>
+<details><summary>Is my child's voice recorded or uploaded?</summary><div><p>No. Speech is recognised on the phone and audio is not saved unless you turn on "Keep recordings" (kept encrypted on the device for 7 days). Voice samples leave the phone only if you pick them one by one to share with a therapist.</p></div></details>
+<details><summary>Is the camera recording?</summary><div><p>No. Mirror mode only shows a live preview so your child can watch their mouth. Nothing is recorded or uploaded.</p></div></details>
+<details><summary>What is the parent gate?</summary><div><p>A short question that young children cannot answer. Settings, purchases and outside links are behind it.</p></div></details>
+<h2>Using the app</h2>
+<details><summary>The app says it can't hear or can't score.</summary><div><p>Check that the microphone and speech recognition are allowed in your phone settings. Some devices or languages do not support on-device recognition; then the app uses Listen and repeat mode without scores. Practice in a quiet place.</p></div></details>
+<details><summary>Is the score a diagnosis?</summary><div><p>No. Scores are for reference only. If you are worried about your child's speech, see a speech and language therapist.</p></div></details>
+<details><summary>How do I share progress with a therapist?</summary><div><p>With Plus or Family, open the report, choose a sharing method (therapist code or PDF) and tap Share. You can stop sharing at any time.</p></div></details>
+<h2>Account and data</h2>
+<details><summary>Do I need an account?</summary><div><p>No. You can use the app as a guest. A free parent account (Sign in with Apple or Google) backs up progress and enables therapist sharing; guest data moves to it.</p></div></details>
+<details><summary>How do I delete our data?</summary><div><p>Go to <strong>Settings → Delete all data</strong> (behind the parent gate). Your parent account, child profiles, progress and shares are deleted from our servers.</p></div></details>
+<h2>Subscriptions</h2>
+<details><summary>How do I cancel my subscription?</summary><div><p>iPhone: Settings → your name → Subscriptions. Android: Google Play → Profile → Payments &amp; subscriptions → Subscriptions. Deleting the app or your data does not cancel it.</p></div></details>
+<details><summary>How do I restore a purchase?</summary><div><p>Go to <strong>Settings → Restore purchases</strong> while signed in to the same Apple ID or Google account.</p></div></details>
+<details><summary>Can I get a refund?</summary><div><p>Refunds are handled by Apple (reportaproblem.apple.com) or Google Play according to their policies.</p></div></details>
+<h2>Still need help?</h2>
+<p>Write to us and include your app version and device model. We usually reply within 2 business days.</p>
+<a class="cta" href="mailto:info@barelyazilim.com?subject=LittleVoice%20Support&amp;body=App%20version%3A%20%0ADevice%3A%20%0A%0A">Contact support</a>
+      </section>
+      <section data-l="tr">
+<h1>Yardım ve SSS</h1>
+<p class="meta">LittleVoice hakkında sık sorulan sorular.</p>
+<h2>Gizlilik ve güvenlik</h2>
+<details><summary>Çocuğumun sesi kaydediliyor veya yükleniyor mu?</summary><div><p>Hayır. Konuşma telefonda tanınır ve "Kayıtları sakla"yı açmadıkça ses kaydedilmez (açarsanız cihazda şifreli olarak 7 gün saklanır). Ses örnekleri yalnızca siz tek tek seçip terapistle paylaşırsanız telefondan çıkar.</p></div></details>
+<details><summary>Kamera kayıt yapıyor mu?</summary><div><p>Hayır. Ayna modu çocuğunuzun ağzını izleyebilmesi için yalnızca canlı önizleme gösterir. Hiçbir şey kaydedilmez veya yüklenmez.</p></div></details>
+<details><summary>Ebeveyn kapısı nedir?</summary><div><p>Küçük çocukların cevaplayamayacağı kısa bir soru. Ayarlar, satın almalar ve dış bağlantılar bunun arkasındadır.</p></div></details>
+<h2>Uygulamayı kullanma</h2>
+<details><summary>Uygulama duyamıyor veya puan veremiyor.</summary><div><p>Telefon ayarlarında mikrofon ve konuşma tanıma izinlerini kontrol edin. Bazı cihaz veya diller cihaz içi tanımayı desteklemez; o zaman uygulama puansız Dinle-tekrarla modunu kullanır. Sessiz bir yerde çalışın.</p></div></details>
+<details><summary>Puan bir tanı mı?</summary><div><p>Hayır. Puanlar yalnızca fikir verir. Çocuğunuzun konuşmasıyla ilgili endişeniz varsa bir dil ve konuşma terapistine başvurun.</p></div></details>
+<details><summary>İlerlemeyi terapistle nasıl paylaşırım?</summary><div><p>Plus veya Family ile raporu açın, paylaşım yöntemini (terapist kodu veya PDF) seçip Paylaş'a dokunun. Paylaşımı istediğiniz an durdurabilirsiniz.</p></div></details>
+<h2>Hesap ve veriler</h2>
+<details><summary>Hesap açmam gerekiyor mu?</summary><div><p>Hayır. Uygulamayı misafir olarak kullanabilirsiniz. Ücretsiz ebeveyn hesabı (Apple veya Google ile giriş) ilerlemeyi yedekler ve terapist paylaşımını açar; misafir verileri hesaba taşınır.</p></div></details>
+<details><summary>Verilerimizi nasıl silerim?</summary><div><p><strong>Ayarlar → Tüm verileri sil</strong> (ebeveyn kapısının arkasında) yolunu izleyin. Ebeveyn hesabınız, çocuk profilleri, ilerleme ve paylaşımlar sunucularımızdan silinir.</p></div></details>
+<h2>Abonelikler</h2>
+<details><summary>Aboneliğimi nasıl iptal ederim?</summary><div><p>iPhone: Ayarlar → adınız → Abonelikler. Android: Google Play → Profil → Ödemeler ve abonelikler → Abonelikler. Uygulamayı veya verileri silmek aboneliği iptal etmez.</p></div></details>
+<details><summary>Satın alımımı nasıl geri yüklerim?</summary><div><p>Aynı Apple Kimliği veya Google hesabıyla giriş yapmışken <strong>Ayarlar → Satın alımları geri yükle</strong> yolunu izleyin.</p></div></details>
+<details><summary>İade alabilir miyim?</summary><div><p>İadeler Apple (reportaproblem.apple.com) veya Google Play tarafından kendi politikalarına göre yapılır.</p></div></details>
+<h2>Hâlâ yardım mı lazım?</h2>
+<p>Uygulama sürümünüzü ve cihaz modelinizi yazarak bize ulaşın. Genellikle 2 iş günü içinde yanıtlarız.</p>
+<a class="cta" href="mailto:info@barelyazilim.com?subject=LittleVoice%20Support&amp;body=App%20version%3A%20%0ADevice%3A%20%0A%0A">Destekle iletişime geç</a>
+      </section>
+      <footer>
+        <a href="littlevoice-app-privacy.html">Privacy</a> ·
+        <a href="littlevoice-app-terms.html">Terms</a> ·
+        <a href="littlevoice-app-support.html">Help &amp; FAQ</a><br />© 2026
+        Barbaros İhtiyar ·
+        <a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a>
+      </footer>
+    </main>
+    <script>
+      (function () {
+        var q = new URLSearchParams(location.search).get("lang");
+        var l =
+          q ||
+          ((navigator.language || "en").toLowerCase().indexOf("tr") === 0
+            ? "tr"
+            : "en");
+        function set(x) {
+          document.documentElement.lang = x;
+          document.querySelectorAll(".lang button").forEach(function (b) {
+            b.setAttribute("aria-pressed", b.dataset.set === x);
+          });
+          document.title = document.body.dataset["t" + x];
+        }
+        document.querySelectorAll(".lang button").forEach(function (b) {
+          b.onclick = function () {
+            set(b.dataset.set);
+          };
+        });
+        set(l === "tr" ? "tr" : "en");
+      })();
+    </script>
+  </body>
+</html>
