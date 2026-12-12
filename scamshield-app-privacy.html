@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy · ScamShield</title>
+    <meta name="description" content="Privacy Policy for ScamShield." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #0f1418;
+        --card: rgba(255, 255, 255, 0.035);
+        --txt: #ece6f7;
+        --muted: #a79fbe;
+        --gold: #4fa3e0;
+        --violet: #c79be0;
+        --stroke: rgba(255, 255, 255, 0.09);
+        --note: rgba(232, 138, 168, 0.07);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg: #fbf3f5;
+          --card: #fffdf9;
+          --txt: #2a2238;
+          --muted: #6b6280;
+          --gold: #1f5f9e;
+          --violet: #6a4bb8;
+          --stroke: rgba(42, 34, 56, 0.1);
+          --note: rgba(184, 69, 106, 0.08);
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        font-family:
+          Manrope,
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          Segoe UI,
+          Roboto,
+          sans-serif;
+        color: var(--txt);
+        line-height: 1.7;
+        background:
+          radial-gradient(
+            1000px 520px at 85% -10%,
+            rgba(155, 123, 224, 0.16),
+            transparent 60%
+          ),
+          radial-gradient(
+            800px 480px at -10% 0%,
+            rgba(232, 138, 168, 0.1),
+            transparent 60%
+          ),
+          var(--bg);
+        min-height: 100vh;
+      }
+      .wrap {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: clamp(20px, 5vw, 56px) 16px 48px;
+      }
+      .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 14px;
+        border: 1px solid var(--stroke);
+        border-radius: 999px;
+        font-weight: 700;
+        background: var(--card);
+        text-decoration: none;
+        color: var(--txt);
+      }
+      .star {
+        color: var(--gold);
+        font-size: 15px;
+      }
+      .lang {
+        display: inline-flex;
+        border: 1px solid var(--stroke);
+        border-radius: 999px;
+        overflow: hidden;
+        background: var(--card);
+      }
+      .lang button {
+        border: 0;
+        background: none;
+        color: var(--muted);
+        font:
+          600 13px Manrope,
+          system-ui,
+          sans-serif;
+        padding: 8px 14px;
+        cursor: pointer;
+      }
+      .lang button[aria-pressed="true"] {
+        background: var(--gold);
+        color: #1a1326;
+      }
+      h1,
+      h2 {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        letter-spacing: -0.01em;
+      }
+      h1 {
+        font-size: clamp(34px, 7vw, 50px);
+        line-height: 1.1;
+        margin: 28px 0 6px;
+        font-weight: 600;
+      }
+      h2 {
+        font-size: clamp(23px, 4vw, 28px);
+        margin: 38px 0 8px;
+        font-weight: 600;
+        color: var(--gold);
+      }
+      h3 {
+        font-size: 16px;
+        margin: 22px 0 4px;
+      }
+      .meta {
+        color: var(--muted);
+        margin: 0 0 20px;
+        font-size: 14px;
+      }
+      a {
+        color: var(--violet);
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--stroke);
+        margin: 30px 0;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin: 6px 0;
+      }
+      .note {
+        border: 1px solid var(--stroke);
+        border-left: 3px solid var(--gold);
+        background: var(--note);
+        padding: 14px 16px;
+        border-radius: 12px;
+        margin: 18px 0;
+      }
+      .toc {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 8px 0 6px;
+      }
+      .toc a {
+        font-size: 13px;
+        text-decoration: none;
+        border: 1px solid var(--stroke);
+        border-radius: 999px;
+        padding: 5px 12px;
+        color: var(--muted);
+        background: var(--card);
+      }
+      .table {
+        overflow-x: auto;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14.5px;
+        margin: 12px 0;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 10px 12px;
+        border: 1px solid var(--stroke);
+        vertical-align: top;
+      }
+      th {
+        background: var(--card);
+      }
+      details {
+        border: 1px solid var(--stroke);
+        border-radius: 14px;
+        background: var(--card);
+        margin: 10px 0;
+        padding: 0 18px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 700;
+        padding: 16px 0;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary::after {
+        content: "+";
+        color: var(--gold);
+        font-size: 20px;
+        line-height: 1;
+      }
+      details[open] summary::after {
+        content: "−";
+      }
+      details > div {
+        padding: 0 0 14px;
+      }
+      .cta {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 12px 20px;
+        border-radius: 999px;
+        background: var(--gold);
+        color: #1a1326;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      footer {
+        color: var(--muted);
+        font-size: 13px;
+        margin-top: 48px;
+        text-align: center;
+      }
+      footer a {
+        color: var(--muted);
+      }
+      [data-l] {
+        display: none;
+      }
+      html[lang="en"] [data-l="en"],
+      html[lang="tr"] [data-l="tr"] {
+        display: block;
+      }
+    </style>
+  </head>
+    <body data-ten="Privacy Policy · ScamShield" data-ttr="Gizlilik Politikası · ScamShield">
+    <main class="wrap">
+      <div class="top">
+        <span class="badge"><span class="star">◆</span> ScamShield</span>
+        <div class="lang" role="group" aria-label="Language">
+          <button data-set="en" aria-pressed="true">EN</button
+          ><button data-set="tr" aria-pressed="false">TR</button>
+        </div>
+      </div>
+      <section data-l="en">
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: December 12, 2026</p>
+<p>This policy explains what data ScamShield (the "app"), provided by Barbaros İhtiyar (the "Developer", "we"), collects, why, and what control you have. ScamShield checks messages, links, phone numbers, IBANs, QR codes and screenshots for signs of fraud and gives a risk score with a red, yellow or green verdict.</p>
+<div class="note">The text of the messages you check is analysed on your device and never leaves it. When a check needs our servers, only the domain name of a link, or a one way hash of a phone number or IBAN, is sent. We do not sell your data, we show no ads and we do not track you across other apps.</div>
+<h2>1. Data we collect</h2>
+<div class="table"><table><tr><th>Category</th><th>Details</th></tr>
+<tr><td>Content you check</td><td>Messages, links, numbers, IBANs, QR codes and screenshots you paste, scan or pick are analysed on your device. The message text and the image are not uploaded or stored by us. For reputation checks only the domain name (for example example.com) or a one way hash of a number or IBAN is sent.</td></tr>
+<tr><td>Community reports</td><td>If you choose to report a scam, we receive the reported value (domain, number or IBAN, up to 200 characters), its type and the situation you select (for example "I clicked"). Free text is not collected.</td></tr>
+<tr><td>Account</td><td>Optional. Name you choose, email address and password (stored as a secure hash), or the identifier from Sign in with Apple or Google; language and time zone. Manual checks work without an account.</td></tr>
+<tr><td>Family plan</td><td>If you use the Family plan: members you invite and, for the guardian, risk alerts that contain only the category and score of a risky event. Message text, links and numbers are never shared with family members. Your family passphrase stays on your device.</td></tr>
+<tr><td>Device</td><td>Device identifier created by the app, push notification token, app version, platform, language, country and time zone.</td></tr>
+<tr><td>Purchases</td><td>Subscription status and purchase history, handled by RevenueCat.</td></tr>
+<tr><td>Usage and diagnostics</td><td>Pseudonymous usage events (Firebase Analytics) and crash reports (Firebase Crashlytics). Checked content, numbers, links and IBANs are never sent to analytics. You can turn analytics off in Settings.</td></tr>
+</table></div>
+<p>Automatic protection features use Apple system extensions. The SMS filter classifies messages from unknown senders on your device; iOS does not give the app access to your messages. Call identification labels known scam numbers from a list stored on your device. If you allow contacts, they are used only on the device to treat known people as trusted. The camera is used only to read QR codes and images are not saved. Screenshots are picked with the system picker, one image at a time. We do not use your location.</p>
+<h2>2. How we use data</h2>
+<ul><li>To score content for fraud risk and show you what to do next.</li><li>To keep community scam lists and blocklists up to date from reports.</li><li>To send notifications such as threat alerts, family alerts and a weekly summary (quiet hours are respected; critical alerts may still arrive).</li><li>To manage subscriptions, prevent abuse, fix bugs and improve the app.</li><li>To inform our team about new sign ups, feedback and subscription events through an internal Telegram notification channel. These notes may contain your user id, device id, email, platform, language, country and plan, never checked content.</li></ul>
+<h2>3. Service providers</h2>
+<ul><li><strong>Our servers</strong> (rented from a hosting provider) store your account, reports and reputation data.</li><li><strong>RevenueCat</strong> and <strong>Apple</strong> process subscriptions and payments. We never see your card details.</li><li><strong>Google Firebase</strong>: Cloud Messaging delivers push notifications; Analytics receives pseudonymous usage events if analytics is on; Crashlytics receives crash reports.</li><li><strong>Telegram</strong> carries our internal team notifications described above.</li><li><strong>Apple</strong> and <strong>Google</strong> sign in, if you choose to use them.</li></ul>
+<h2>4. Children</h2>
+<p>ScamShield is not directed to children under 13. In the Family plan, members join only by accepting an invitation.</p>
+<h2>5. Retention and deletion</h2>
+<p>Your data is kept while your account is active. You can delete your account in <strong>Settings → Delete account</strong>. Deletion is completed within 30 days; signing in again during that time cancels the request. Community reports are kept as anonymous counts. Cancel any active subscription separately in your App Store settings. Backups are overwritten within a short period.</p>
+<h2>6. Your rights</h2>
+<p>Depending on where you live (for example GDPR in the EEA/UK or KVKK in Türkiye), you can access, correct, export, delete or object to the use of your data. Email us to use these rights. You can also complain to your local data protection authority.</p>
+<h2>7. Security</h2>
+<p>Data is sent over encrypted connections (HTTPS). No system is perfectly secure, but we work to protect your data.</p>
+<h2>8. Changes</h2>
+<p>We may update this policy. The date at the top shows the latest version; important changes will be announced in the app.</p>
+<h2>9. Contact</h2>
+<p>Barbaros İhtiyar, Istanbul, Türkiye<br /><a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a></p>
+
+      </section>
+      <section data-l="tr">
+
+<h1>Gizlilik Politikası</h1>
+<p class="meta">Son güncelleme: 12 Aralık 2026</p>
+<p>Bu politika, Barbaros İhtiyar ("Geliştirici", "biz") tarafından sunulan ScamShield uygulamasının hangi verileri neden topladığını ve sizin ne kontrolünüz olduğunu açıklar. ScamShield mesaj, link, telefon numarası, IBAN, QR kod ve ekran görüntülerini dolandırıcılık işaretleri için inceler ve kırmızı, sarı veya yeşil hükümle bir risk puanı verir.</p>
+<div class="note">Kontrol ettiğiniz mesajların metni cihazınızda analiz edilir ve cihazdan çıkmaz. Bir kontrol sunucumuza ihtiyaç duyduğunda yalnızca linkin alan adı ya da numara veya IBAN'ın tek yönlü özeti (hash) gönderilir. Verilerinizi satmayız, reklam göstermeyiz, sizi başka uygulamalarda izlemeyiz.</div>
+<h2>1. Topladığımız veriler</h2>
+<div class="table"><table><tr><th>Kategori</th><th>Ayrıntı</th></tr>
+<tr><td>Kontrol ettiğiniz içerik</td><td>Yapıştırdığınız, taradığınız veya seçtiğiniz mesaj, link, numara, IBAN, QR kod ve ekran görüntüleri cihazınızda analiz edilir. Mesaj metni ve görsel tarafımıza yüklenmez, saklanmaz. İtibar kontrolü için yalnızca alan adı (ör. ornek.com) ya da numara veya IBAN'ın tek yönlü özeti gönderilir.</td></tr>
+<tr><td>Topluluk bildirimleri</td><td>Bir dolandırıcılığı bildirmeyi seçerseniz bildirilen değeri (alan adı, numara veya IBAN, en fazla 200 karakter), türünü ve seçtiğiniz durumu (ör. "Tıkladım") alırız. Serbest metin toplanmaz.</td></tr>
+<tr><td>Hesap</td><td>İsteğe bağlı. Seçtiğiniz ad, e-posta adresi ve parola (güvenli özet olarak saklanır) ya da Apple veya Google ile girişten gelen kimlik; dil ve saat dilimi. Manuel kontroller hesapsız çalışır.</td></tr>
+<tr><td>Aile planı</td><td>Aile planını kullanırsanız: davet ettiğiniz üyeler ve vasi için yalnızca riskli olayın kategorisi ile puanını içeren uyarılar. Mesaj metni, link ve numara aile üyeleriyle asla paylaşılmaz. Aile parolanız cihazınızda kalır.</td></tr>
+<tr><td>Cihaz</td><td>Uygulamanın oluşturduğu cihaz kimliği, bildirim jetonu, uygulama sürümü, platform, dil, ülke ve saat dilimi.</td></tr>
+<tr><td>Satın almalar</td><td>RevenueCat üzerinden abonelik durumu ve satın alma geçmişi.</td></tr>
+<tr><td>Kullanım ve teşhis</td><td>Takma adlı kullanım olayları (Firebase Analytics) ve çökme raporları (Firebase Crashlytics). Kontrol edilen içerik, numara, link ve IBAN analitiğe asla gönderilmez. Analitiği Ayarlar'dan kapatabilirsiniz.</td></tr>
+</table></div>
+<p>Otomatik koruma özellikleri Apple sistem uzantılarını kullanır. SMS filtresi bilinmeyen gönderenlerden gelen mesajları cihazınızda sınıflandırır; iOS uygulamaya mesajlarınıza erişim vermez. Arama tanıma, bilinen dolandırıcı numaraları cihazınızda tutulan bir listeyle etiketler. Rehbere izin verirseniz rehber yalnızca cihazda, bilinen kişileri güvenilir saymak için kullanılır. Kamera yalnızca QR kod okumak için kullanılır, görüntü kaydedilmez. Ekran görüntüleri sistem seçicisiyle tek tek seçilir. Konumunuzu kullanmayız.</p>
+<h2>2. Verileri nasıl kullanırız</h2>
+<ul><li>İçeriği dolandırıcılık riskine göre puanlamak ve ne yapmanız gerektiğini göstermek için.</li><li>Topluluk dolandırıcılık listelerini ve engelleme listelerini bildirimlerle güncel tutmak için.</li><li>Tehdit uyarısı, aile uyarısı ve haftalık özet gibi bildirimleri göndermek için (sessiz saatlere uyulur; kritik uyarılar yine gelebilir).</li><li>Abonelikleri yönetmek, kötüye kullanımı önlemek, hataları gidermek ve uygulamayı geliştirmek için.</li><li>Yeni kayıtlar, geri bildirimler ve abonelik olayları hakkında ekibimizi dahili bir Telegram bildirim kanalıyla bilgilendirmek için. Bu notlar kullanıcı kimliği, cihaz kimliği, e-posta, platform, dil, ülke ve plan bilgisini içerebilir; kontrol edilen içeriği asla içermez.</li></ul>
+<h2>3. Hizmet sağlayıcılar</h2>
+<ul><li><strong>Sunucularımız</strong> (bir barındırma sağlayıcısından kiralanır) hesabınızı, bildirimleri ve itibar verilerini saklar.</li><li><strong>RevenueCat</strong> ile <strong>Apple</strong> abonelik ve ödemeleri işler. Kart bilgilerinizi asla görmeyiz.</li><li><strong>Google Firebase</strong>: Cloud Messaging bildirimleri iletir; analitik açıksa Analytics takma adlı kullanım olaylarını alır; Crashlytics çökme raporlarını alır.</li><li><strong>Telegram</strong> yukarıda anlatılan dahili ekip bildirimlerini taşır.</li><li>Tercih ederseniz <strong>Apple</strong> ve <strong>Google</strong> ile giriş.</li></ul>
+<h2>4. Çocuklar</h2>
+<p>ScamShield 13 yaşından küçük çocuklara yönelik değildir. Aile planında üyeler yalnızca daveti kabul ederek katılır.</p>
+<h2>5. Saklama ve silme</h2>
+<p>Verileriniz hesabınız açık olduğu sürece saklanır. Hesabınızı <strong>Ayarlar → Hesabı sil</strong> yolundan silebilirsiniz. Silme 30 gün içinde tamamlanır; bu sürede yeniden giriş yaparsanız talep iptal olur. Topluluk bildirimleri anonim sayılar olarak kalır. Etkin aboneliğinizi App Store ayarlarından ayrıca iptal edin. Yedekler kısa süre içinde üzerine yazılır.</p>
+<h2>6. Haklarınız</h2>
+<p>Yaşadığınız yere göre (ör. KVKK veya AEA/Birleşik Krallık'ta GDPR) verilerinize erişme, düzeltme, dışa aktarma, silme ve işlenmesine itiraz etme haklarınız vardır. Bu haklar için bize yazın. Ayrıca yerel veri koruma otoritesine şikâyette bulunabilirsiniz.</p>
+<h2>7. Güvenlik</h2>
+<p>Veriler şifreli bağlantılarla (HTTPS) iletilir. Hiçbir sistem kusursuz değildir ama verilerinizi korumak için çalışırız.</p>
+<h2>8. Değişiklikler</h2>
+<p>Bu politikayı güncelleyebiliriz. Üstteki tarih son sürümü gösterir; önemli değişiklikler uygulamada duyurulur.</p>
+<h2>9. İletişim</h2>
+<p>Barbaros İhtiyar, İstanbul, Türkiye<br /><a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a></p>
+
+      </section>
+      <footer>
+        <a href="scamshield-app-marketing.html">ScamShield</a> ·
+        <a href="scamshield-app-privacy.html">Privacy</a> ·
+        <a href="scamshield-app-terms.html">Terms</a> ·
+        <a href="scamshield-app-support.html">Help &amp; FAQ</a><br />© 2026
+        Barbaros İhtiyar ·
+        <a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a>
+      </footer>
+    </main>
+    <script>
+      (function () {
+        var q = new URLSearchParams(location.search).get("lang");
+        var l =
+          q ||
+          ((navigator.language || "en").toLowerCase().indexOf("tr") === 0
+            ? "tr"
+            : "en");
+        function set(x) {
+          document.documentElement.lang = x;
+          document.querySelectorAll(".lang button").forEach(function (b) {
+            b.setAttribute("aria-pressed", b.dataset.set === x);
+          });
+          document.title = document.body.dataset["t" + x];
+        }
+        document.querySelectorAll(".lang button").forEach(function (b) {
+          b.onclick = function () {
+            set(b.dataset.set);
+          };
+        });
+        set(l === "tr" ? "tr" : "en");
+      })();
+    </script>
+  </body>
+</html>
