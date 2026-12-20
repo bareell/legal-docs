@@ -50,7 +50,7 @@
   <main class="wrap">
     <span class="badge"><span class="dot"></span> Reviora</span>
     <h1>Privacy Policy</h1>
-    <p class="meta"><strong>Last updated:</strong> November 29, 2026</p>
+    <p class="meta"><strong>Last updated:</strong> December 20, 2026</p>
 
     <p>This Privacy Policy explains how <strong>Reviora</strong> ("we", "our", "us"), a mobile
     application provided by <strong>Barbaros İhtiyar</strong> (the "Developer"), collects, uses,
@@ -94,6 +94,7 @@
     <ul>
       <li>An anonymous account identifier and authentication token,</li>
       <li>A referral code (if you invite friends or redeem an invite),</li>
+      <li>Details you add to a photo yourself: date, place, names of people and a voice memory,</li>
       <li>Your email address and message content <em>only if</em> you contact us voluntarily.</li>
     </ul>
 
@@ -109,7 +110,11 @@
       <li>Device model and operating system version,</li>
       <li>App version, language and region settings,</li>
       <li>Anonymized crash and error logs,</li>
-      <li>Aggregated usage events (e.g. which features are used) to improve the app,</li>
+      <li>Usage events (e.g. which features are used) to improve the app,</li>
+      <li>Screen recordings of how the app is used: taps, screen changes and the text and images
+        shown on your screen. These recordings are not masked, so your original and enhanced
+        photos, including any faces in them, can be visible when they are on screen. Where consent
+        is required, recording continues only if you give it,</li>
       <li>A push notification token, if you allow notifications, so we can send you
         result-ready and other app notifications. You can turn notifications off at any time
         in your device settings.</li>
@@ -176,10 +181,11 @@
     <table>
       <tr><th>Provider</th><th>Purpose</th><th>Data involved</th></tr>
       <tr><td>Cloud storage (Cloudflare R2)</td><td>Store input/output images</td><td>Your photos, account identifier</td></tr>
-      <tr><td>Replicate, Inc.</td><td>Run AI models for the photo feature you request (including language models such as OpenAI models hosted on Replicate, used to analyze the photo), only after your explicit consent</td><td>The selected photo or a time-limited secure link to that photo</td></tr>
+      <tr><td>Replicate, Inc.</td><td>Run AI models for the photo feature you request (including language models such as OpenAI models hosted on Replicate, used to analyze the photo), only after your explicit consent</td><td>The selected photo or a time-limited secure link to that photo, and any text you write to describe the edit you want</td></tr>
       <tr><td>RevenueCat</td><td>Subscription management</td><td>Subscription status, purchase identifiers</td></tr>
       <tr><td>Apple App Store / Google Play</td><td>Payments &amp; distribution</td><td>Billing handled by the store</td></tr>
-      <tr><td>Google Firebase (Analytics, Crashlytics, Cloud Messaging)</td><td>Aggregated usage analytics, crash reports and push notifications</td><td>App instance identifier, device and app information, usage events, crash logs, push token; never your photos</td></tr>
+      <tr><td>Google Firebase (Crashlytics, Cloud Messaging)</td><td>Crash reports and push notifications</td><td>App instance identifier, device and app information, crash logs, push token; never your photos</td></tr>
+      <tr><td>Microsoft Clarity (<a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>)</td><td>Usage analytics and screen recordings to improve the app</td><td>Device and app information, usage events and the content shown on screen, which can include your photos</td></tr>
       <tr><td>Google AdMob</td><td>In-app advertising</td><td>Advertising identifier (only with your tracking permission); never your photos</td></tr>
     </table>
     <p>We do not sell your personal data. We require service providers that process personal data
@@ -205,16 +211,17 @@
     private cloud storage (Cloudflare R2) and are linked only to your anonymous account — we do
     not collect your name or email address for this purpose.</p>
     <p>Your photos are retained while your account is active. You can delete any photo, or your
-    entire account, at any time from within the app; deletion removes the images from our storage
-    immediately, and any residual records are permanently purged within 30 days. Uploaded photos
-    that are never processed are automatically deleted within 7 days.</p>
+    entire account, at any time from within the app; deletion starts right away and the image files are
+    normally removed from our storage within minutes. The remaining account and job records are
+    permanently deleted after 30 days. Uploaded photos that are never processed are removed by a
+    daily cleanup once they are older than 7 days.</p>
 
     <hr>
 
     <h2>7. Data Retention</h2>
     <p>Your uploaded photos and processed results are retained while your account is active so you
     can re-access them. You may delete individual results in the app. When you request account
-    deletion (or after a prolonged period of inactivity), your stored input and output images and
+    deletion from within the app, your stored input and output images and
     associated account data are deleted from our systems. Anonymized, aggregated logs that no
     longer identify you may be retained for analytics and security.</p>
 
