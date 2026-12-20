@@ -274,7 +274,7 @@
       </div>
       <section data-l="en">
         <h1>Privacy Policy</h1>
-        <p class="meta">Last updated: December 14, 2026</p>
+        <p class="meta">Last updated: December 20, 2026</p>
         <p>
           This policy explains how <strong>MyLuna</strong> ("the app", "we"),
           provided by <strong>Barbaros İhtiyar</strong> (the "Developer", data
@@ -285,8 +285,10 @@
         </p>
         <div class="note">
           Short version: your health records are used only to provide the app to
-          you. We do <strong>not</strong> sell or share your health data and we
-          <strong>never</strong> use it for advertising. The free version shows
+          you. We do <strong>not</strong> sell your health data and we
+          <strong>never</strong> use it for advertising. If you allow usage
+          statistics, Microsoft Clarity records the screen, and screens that show
+          your health records are hidden in those recordings. The free version shows
           ads served by Google AdMob, which rely on device and ad data only,
           never on your period or health records. Where Google's consent form
           applies (for example in the EEA and the UK), ads are personalised only
@@ -316,7 +318,9 @@
             <strong>Sign in with Apple</strong> or <strong>Google</strong>, so
             your records can be synced and restored on a new phone. In that case
             we receive from Apple or Google an account identifier and, if you
-            choose to share it, your email address. MyLuna has no email and
+            choose to share it, your email address. If the account you sign in to already has
+            records, what you entered on this phone without an account is added to
+            it. MyLuna has no email and
             password accounts and never sees your Apple or Google password.
           </li>
         </ul>
@@ -358,6 +362,18 @@
           subscription status (plan, active or expired, expiry date), never your
           payment card details.
         </p>
+        <h3>Service notifications to the developer</h3>
+        <p>
+          When a new account is created or a subscription starts or changes, our
+          server sends a message to the developer's private
+          <strong>Telegram</strong> chat so that we can run and support the
+          service. For a new account it contains your name and email address (if
+          you gave them), the device identifier of the account, platform, language,
+          country, plan and registration time. For a subscription it contains the
+          account and device identifier, email address, platform, language,
+          country, plan, product, transaction identifier, expiry date and status.
+          It never contains health records, notes or assistant conversations.
+        </p>
         <h3>Diagnostics</h3>
         <p>
           Crash reports and technical diagnostics (device model, OS version, app
@@ -366,18 +382,28 @@
           email address or other personal content. We do not use Firebase
           Analytics.
         </p>
-        <h3>Anonymous usage statistics (optional)</h3>
+        <h3>Usage statistics and screen recordings (optional)</h3>
         <p>
-          Only if you tick <strong>Share anonymous usage statistics</strong> on
-          the consent screen (off by default) do we use
+          Only if you tick
+          <strong>Share usage statistics and screen recordings</strong> on the
+          consent screen (off by default) do we use
           <strong>Microsoft Clarity</strong> to understand how the app is used:
           screen names, fixed action names (for example "onboarding completed",
           "entry added", "paywall viewed") and technical session data (device
-          model, OS, app version, a random Clarity identifier). The screen
-          recording is fully masked, so no screen content is captured, and we
-          never send health values (period dates, symptoms, temperature,
-          pregnancy details) or your name or email to Clarity. Clarity does not
-          use the advertising identifier. You can turn this off at any time in
+          model, OS, app version, a random Clarity identifier). Clarity also
+          records the screen and your taps. The recording is masked by default:
+          the content of every screen that shows or asks for your health records,
+          notes, assistant conversations, name, email or invitation code is
+          hidden in it. On iPhone only these screens are recorded unmasked, and
+          none of them shows your records: the opening and welcome screens, the
+          consent screen, the sign in screen, the MyLuna Plus screen, the update
+          notice and the notifications off notice. On Android every screen is
+          masked. Names of screens that could reveal a health condition (for
+          example the pregnancy or pill screens) are sent under one neutral name.
+          Microsoft processes this data under its own privacy statement
+          (<a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>). Clarity does not use the
+          advertising identifier. If this text changes, an earlier permission is
+          no longer used and we ask you again. You can turn this off at any time in
           <strong>Settings → Privacy</strong>; collection then stops.
         </p>
         <h3>Advertising</h3>
@@ -417,12 +443,14 @@
           </li>
           <li>
             <strong
-              >Account security, abuse prevention, crash diagnostics:</strong
+              >Account security, abuse prevention, crash diagnostics, service
+              notifications to the developer:</strong
             >
             our legitimate interest in a safe and stable app.
           </li>
           <li>
-            <strong>Anonymous usage statistics (Microsoft Clarity):</strong>
+            <strong>Usage statistics and masked screen recordings (Microsoft
+              Clarity):</strong>
             your consent on the consent screen, which you can withdraw in
             Settings.
           </li>
@@ -483,8 +511,9 @@
             <tr>
               <td>Microsoft (Clarity)</td>
               <td>
-                Optional anonymous usage statistics (screen and action names,
-                masked session), only with your consent
+                Optional usage statistics and screen recordings (screen and
+                action names; screens with health records or personal details are
+                masked), only with your consent
               </td>
             </tr>
             <tr>
@@ -508,6 +537,14 @@
             <tr>
               <td>RevenueCat, Apple, Google Play</td>
               <td>Subscription purchases and status</td>
+            </tr>
+            <tr>
+              <td>Telegram</td>
+              <td>
+                Service messages to the developer: name, email, device and
+                account identifier, platform, language, country, subscription
+                details. No health data
+              </td>
             </tr>
           </table>
         </div>
@@ -625,7 +662,7 @@
       </section>
       <section data-l="tr">
         <h1>Gizlilik Politikası</h1>
-        <p class="meta">Son güncelleme: 14 Aralık 2026</p>
+        <p class="meta">Son güncelleme: 20 Aralık 2026</p>
         <p>
           Bu politika, <strong>Barbaros İhtiyar</strong> ("Geliştirici", veri
           sorumlusu) tarafından sunulan <strong>MyLuna</strong> uygulamasının
@@ -639,8 +676,10 @@
         <div class="note">
           Kısaca: sağlık kayıtlarınız yalnızca size uygulamayı sunmak için
           kullanılır. Sağlık verilerinizi
-          <strong>satmayız, paylaşmayız</strong> ve
-          <strong>asla reklam için kullanmayız</strong>. Ücretsiz sürümde Google
+          <strong>satmayız</strong> ve
+          <strong>asla reklam için kullanmayız</strong>. Kullanım istatistiklerine
+          izin verirseniz Microsoft Clarity ekranı kaydeder; sağlık kayıtlarınızı
+          gösteren ekranlar bu kayıtta gizlenir. Ücretsiz sürümde Google
           AdMob tarafından sunulan reklamlar gösterilir; bu reklamlar yalnızca
           cihaz ve reklam verilerine dayanır, regl veya sağlık kayıtlarınıza
           asla dayanmaz. Google onay formunun geçerli olduğu yerlerde (örneğin
@@ -672,7 +711,8 @@
             <strong>Apple ile Giriş</strong> veya <strong>Google</strong> ile
             giriş yapabilirsiniz. Bu durumda Apple veya Google'dan bir hesap
             kimliği ve paylaşmayı seçerseniz e-posta adresinizi alırız.
-            MyLuna'da e-posta ve parola ile hesap yoktur; Apple veya Google
+            Giriş yaptığınız hesapta zaten kayıt
+            varsa, bu telefonda hesapsız girdikleriniz o hesaba eklenir. MyLuna'da e-posta ve parola ile hesap yoktur; Apple veya Google
             parolanızı hiçbir zaman görmeyiz.
           </li>
         </ul>
@@ -717,6 +757,18 @@
           abonelik durumunuzu (plan, aktif veya sona ermiş, bitiş tarihi)
           alırız; kart bilgilerinizi asla almayız.
         </p>
+        <h3>Geliştiriciye giden hizmet bildirimleri</h3>
+        <p>
+          Yeni bir hesap açıldığında ya da bir abonelik başladığında veya
+          değiştiğinde sunucumuz, hizmeti yürütebilmemiz ve destek verebilmemiz
+          için geliştiricinin özel <strong>Telegram</strong> sohbetine bir mesaj
+          gönderir. Yeni hesapta bu mesaj adınızı ve e-posta adresinizi
+          (verdiyseniz), hesabın cihaz kimliğini, platformu, dili, ülkeyi, planı ve
+          kayıt zamanını içerir. Abonelikte hesap ve cihaz kimliğini, e-posta
+          adresinizi, platformu, dili, ülkeyi, planı, ürünü, işlem numarasını,
+          bitiş tarihini ve durumu içerir. Sağlık kayıtları, notlar ve asistan
+          konuşmaları bu mesajlarda asla yer almaz.
+        </p>
         <h3>Tanılama</h3>
         <p>
           Çökme raporları ve teknik tanılama verileri (cihaz modeli, işletim
@@ -725,19 +777,28 @@
           veya kişisel içeriğinizi içermeyecek şekilde yapılandırılmıştır.
           Firebase Analytics kullanmayız.
         </p>
-        <h3>Anonim kullanım istatistikleri (isteğe bağlı)</h3>
+        <h3>Kullanım istatistikleri ve ekran kaydı (isteğe bağlı)</h3>
         <p>
-          Yalnızca onay ekranında <strong>Anonim kullanım istatistikleri
-          paylaş</strong> seçeneğini işaretlerseniz (varsayılan olarak kapalı)
+          Yalnızca onay ekranında <strong>Kullanım istatistikleri ve
+          ekran kaydı paylaş</strong> seçeneğini işaretlerseniz (varsayılan olarak kapalı)
           uygulamanın nasıl kullanıldığını anlamak için
           <strong>Microsoft Clarity</strong> kullanırız: ekran adları, sabit
           işlem adları (örneğin "onboarding tamamlandı", "kayıt eklendi",
           "abonelik ekranı görüntülendi") ve teknik oturum verileri (cihaz
           modeli, işletim sistemi, uygulama sürümü, rastgele bir Clarity
-          tanımlayıcısı). Ekran kaydı tamamen maskelenir, ekran içeriği
-          alınmaz; sağlık değerleriniz (regl tarihleri, belirtiler, ısı,
-          gebelik bilgileri), adınız veya e-posta adresiniz Clarity'ye asla
-          gönderilmez. Clarity reklam tanımlayıcısını kullanmaz. Bu seçeneği
+          tanımlayıcısı). Clarity ekranı ve
+          dokunuşlarınızı da kaydeder. Kayıt varsayılan olarak maskelidir: sağlık
+          kayıtlarınızı, notlarınızı, asistan konuşmalarınızı, adınızı, e-posta
+          adresinizi veya davet kodunuzu gösteren ya da soran her ekranın içeriği
+          kayıtta gizlenir. iPhone'da yalnızca şu ekranlar maskesiz kaydedilir ve
+          hiçbiri kayıtlarınızı göstermez: açılış ve karşılama ekranları, onay
+          ekranı, giriş ekranı, MyLuna Plus ekranı, güncelleme bildirimi ve
+          bildirimler kapalı uyarısı. Android'de bütün ekranlar maskelidir. Adı
+          bir sağlık durumunu belli edebilecek ekranlar (örneğin gebelik veya hap
+          ekranları) tek bir nötr adla gönderilir. Microsoft bu verileri kendi
+          gizlilik bildirimine göre işler
+          (<a href="https://privacy.microsoft.com/privacystatement">Microsoft Gizlilik Bildirimi</a>). Clarity reklam tanımlayıcısını
+          kullanmaz. Bu metin değişirse önceki izniniz kullanılmaz, yeniden sorarız. Bu seçeneği
           istediğiniz zaman <strong>Ayarlar → Gizlilik</strong> bölümünden
           kapatabilirsiniz; kapatınca toplama durur.
         </p>
@@ -779,13 +840,14 @@
           </li>
           <li>
             <strong
-              >Hesap güvenliği, kötüye kullanımın önlenmesi, çökme
-              analizi:</strong
+              >Hesap güvenliği, kötüye kullanımın önlenmesi, çökme analizi,
+              geliştiriciye giden hizmet bildirimleri:</strong
             >
             güvenli ve kararlı bir uygulama sunmaya yönelik meşru menfaatimiz.
           </li>
           <li>
-            <strong>Anonim kullanım istatistikleri (Microsoft Clarity):</strong>
+            <strong>Kullanım istatistikleri ve maskeli ekran kaydı (Microsoft
+              Clarity):</strong>
             onay ekranında verdiğiniz ve Ayarlar'dan geri alabileceğiniz rıza.
           </li>
           <li><strong>Abonelikler:</strong> satın alma sözleşmesinin ifası.</li>
@@ -841,8 +903,9 @@
             <tr>
               <td>Microsoft (Clarity)</td>
               <td>
-                İsteğe bağlı anonim kullanım istatistikleri (ekran ve işlem
-                adları, maskelenmiş oturum), yalnızca rızanızla
+                İsteğe bağlı kullanım istatistikleri ve ekran kayıtları (ekran
+                ve işlem adları; sağlık kaydı veya kişisel bilgi gösteren ekranlar
+                maskelidir), yalnızca rızanızla
               </td>
             </tr>
             <tr>
@@ -867,6 +930,14 @@
             <tr>
               <td>RevenueCat, Apple, Google Play</td>
               <td>Abonelik satın alma ve durumu</td>
+            </tr>
+            <tr>
+              <td>Telegram</td>
+              <td>
+                Geliştiriciye giden hizmet mesajları: ad, e-posta, cihaz ve
+                hesap kimliği, platform, dil, ülke, abonelik bilgileri. Sağlık
+                verisi içermez
+              </td>
             </tr>
           </table>
         </div>
