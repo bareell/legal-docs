@@ -42,28 +42,30 @@ footer{color:var(--mute);font-size:13px;margin-top:18px;text-align:center}
 <div class="lang" role="group" aria-label="Language"><button data-set="tr" aria-pressed="false">TR</button><button data-set="en" aria-pressed="true">EN</button></div></div>
 <div class="card">
 <section data-l="en">
-<h1>Privacy Policy</h1><p class="meta">Last updated: December 17, 2026</p>
-<p>RepairTogether is an after argument communication assistant for couples. This policy explains what we collect, why, and what we never see. The data controller is Barbaros İhtiyar, Istanbul, Türkiye (<a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a>).</p>
-<div class="note"><b>In short:</b> your drafts and heat scores are analyzed on your device and never leave it. Messages and session answers you share with your partner are end to end encrypted, so we cannot read them. No ads, no tracking, no data sales.</div>
+<h1>Privacy Policy</h1><p class="meta">Last updated: December 20, 2026</p>
+<p>RepairTogether is an after argument communication assistant for couples. This policy explains what we collect, why, and who can see it. The data controller is Barbaros İhtiyar, Istanbul, Türkiye (<a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a>).</p>
+<div class="note"><b>In short:</b> your drafts and heat scores are analyzed on your device and are not sent to our server. Messages and session answers you share with your partner are end to end encrypted in transit and on our server. If usage data sharing is on, app usage is also recorded with Microsoft Clarity; every screen that shows your texts, names or scores is masked in those recordings. You can turn it off in Settings. No ads, no tracking across other apps, no data sales.</div>
 <div class="warn">RepairTogether is not therapy or a crisis service. If you are afraid or at risk of harm, see <a href="#safety-en">Safety</a> below.</div>
-<h2>What stays on your device</h2>
+<h2>What is not sent to our server</h2>
 <ul><li>Text you type or paste to soften or decode. The analysis engine runs on the device; the draft and its heat score are not sent to our server.</li><li>The heat meter, your argument style quiz and personal patterns.</li><li>Your device encryption key (kept in the app's secure storage).</li></ul>
+<p>These screens are masked in the Microsoft Clarity screen recordings described below: their text and results are replaced with placeholders.</p>
 <h2>What we collect</h2>
 <div class="table"><table><tr><th>Data</th><th>Purpose</th><th>Linked to you</th></tr>
 <tr><td>Display name (the name your partner sees)</td><td>App functionality</td><td>Yes</td></tr>
 <tr><td>User ID, app device ID, push token</td><td>Account, pairing and notifications</td><td>Yes</td></tr>
 <tr><td>Subscription status (via RevenueCat)</td><td>Unlocking Plus and Couple plans</td><td>Yes</td></tr>
-<tr><td>Messages, repair phrases, session answers, agreements, thank you notes, stop word</td><td>Delivering them to your partner. Stored only as end to end encrypted data; we cannot read them</td><td>Yes (encrypted)</td></tr>
+<tr><td>Messages, repair phrases, session answers, agreements, thank you notes, stop word</td><td>Delivering them to your partner. Stored on our server only as end to end encrypted data that the server cannot read</td><td>Yes (encrypted)</td></tr>
 <tr><td>Content free usage counts (heat band, topic category, step number)</td><td>Product analytics on our own server</td><td>No (one way hash)</td></tr>
+<tr><td>Usage events and screen recordings (Microsoft Clarity): taps, screen changes, and events with content free details such as heat band, topic category and step number. Screens showing drafts, messages, session answers, notes, agreements, heat scores, quiz results or names are masked. Only screens without private content are readable: the opening and introduction screens, the tools list, empty and loading screens, and the payment, account backup, solo mode and notification settings pages</td><td>Understanding how the app is used and improving it. On unless you turn it off in Settings</td><td>Yes (user ID)</td></tr>
 <tr><td>Crash reports (Firebase Crashlytics)</td><td>Fixing errors</td><td>No</td></tr></table></div>
 <p>We do <b>not</b> collect email addresses (Apple or Google sign in tokens are verified, the email is not stored), passwords, phone numbers, location, contacts, photos, microphone audio or your SMS and chat apps. You can use the app as a guest without any account.</p>
 <h2>End to end encryption</h2>
-<p>Each device creates its own key pair. When you pair, a couple key is created on a device and shared only with your devices and your partner's devices. Content is encrypted with XChaCha20-Poly1305 before it leaves your phone. For a web link sent to a partner without the app, the key travels in the link fragment and never reaches our server. Data in transit is protected by TLS.</p>
+<p>Each device creates its own key pair. When you pair, a couple key is created on a device and shared only with your devices and your partner's devices. Content is encrypted with XChaCha20-Poly1305 before it leaves your phone. For a web link sent to a partner without the app, the key travels in the link fragment and never reaches our server. Data in transit is protected by TLS. Screens that show decrypted content are masked in Microsoft Clarity screen recordings, so we cannot read it there either.</p>
 <h2>What your partner sees</h2>
 <p>Your partner sees the repair phrases and notes you send, your break request and return time, your step answers after you both have written, and agreements you sign. Your partner never sees your drafts, heat scores, heat meter choices, personal patterns, or whether you opened the safety screen.</p>
 <h2>Service providers</h2>
-<ul><li><b>RevenueCat</b>: subscription status.</li><li><b>Apple and Google</b>: sign in, payments and push delivery (APNs, Firebase Cloud Messaging).</li><li><b>Firebase Crashlytics</b>: crash reports.</li><li><b>Telegram</b>: internal team notifications about new sign ups and subscription events. These may contain your user ID, app device ID, display name, platform, language, country and plan, never your messages or drafts.</li><li>Our servers are hosted by OVH in the European Union.</li></ul>
-<p>We do not use advertising SDKs, advertising identifiers, App Tracking Transparency prompts or third party analytics. We do not sell or share your data for advertising.</p>
+<ul><li><b>RevenueCat</b>: subscription status.</li><li><b>Apple and Google</b>: sign in, payments and push delivery (APNs, Firebase Cloud Messaging).</li><li><b>Firebase Crashlytics</b>: crash reports.</li><li><b>Microsoft Clarity</b>: usage events and screen recordings, with screens that show private content masked, if usage data sharing is on. Microsoft processes this data under its own privacy statement (<a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>).</li><li><b>Telegram</b>: internal team notifications about new sign ups and subscription events. These may contain your user ID, app device ID, display name, platform, language, country and plan, never your messages or drafts.</li><li>Our servers are hosted by OVH in the European Union.</li></ul>
+<p>We do not use advertising SDKs, advertising identifiers or App Tracking Transparency prompts. The only third party analytics service is Microsoft Clarity. We do not sell or share your data for advertising.</p>
 <h2>Retention</h2>
 <p>Data is kept while your account exists. If you unpair, the shared bowl becomes read only for both of you and is deleted after 30 days. Web links expire after 24 hours. Unused guest accounts may be removed after long inactivity.</p>
 <h2 id="delete-en">Deleting your data</h2>
@@ -75,33 +77,35 @@ footer{color:var(--mute);font-size:13px;margin-top:18px;text-align:center}
 <p>Under KVKK and GDPR you can request access, correction, deletion and a copy of your own account data. Session answers and agreements belong to both partners and are not exported. Contact <a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a>; you may also complain to your data protection authority.</p>
 <h2>Children</h2><p>RepairTogether is intended for adults (18+) and is not directed at children.</p>
 <h2 id="safety-en">Safety</h2>
-<p>If the app detects signs of fear or physical harm in what you write, it shows a safety screen instead of softening. That screen is never shown to your partner and is not saved to history.</p>
+<p>If the app detects signs of fear or physical harm in what you write, it shows a safety screen instead of softening. That screen is never shown to your partner and is not saved to history. It is masked in Microsoft Clarity screen recordings.</p>
 <div class="num"><span>Emergency (Türkiye)<br><small>If you are in danger, call now</small></span><b>112</b></div><div class="num"><span>Social Support Line (Türkiye)<br><small>24 hours, 7 days</small></span><b>183</b></div><div class="num"><span>KADES (Türkiye)<br><small>Emergency support app for women</small></span><b>App</b></div><p class="meta" style="margin-top:10px">Outside Türkiye, call your local emergency number.</p>
 <h2>Changes</h2><p>We will update this page when the policy changes; the "Last updated" date shows the latest version.</p>
 </section>
 <section data-l="tr">
-<h1>Gizlilik Politikası</h1><p class="meta">Son güncelleme: 17 Aralık 2026</p>
-<p>RepairTogether çiftler için tartışma sonrası iletişim asistanıdır. Bu politika neyi, neden topladığımızı ve neyi hiç görmediğimizi açıklar. Veri sorumlusu: Barbaros İhtiyar, İstanbul, Türkiye (<a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a>).</p>
-<div class="note"><b>Kısaca:</b> taslakların ve ısı puanların cihazında analiz edilir, cihazdan çıkmaz. Partnerinle paylaştığın mesajlar ve oturum yanıtları uçtan uca şifrelidir, biz okuyamayız. Reklam yok, izleme yok, veri satışı yok.</div>
+<h1>Gizlilik Politikası</h1><p class="meta">Son güncelleme: 20 Aralık 2026</p>
+<p>RepairTogether çiftler için tartışma sonrası iletişim asistanıdır. Bu politika neyi, neden topladığımızı ve kimin görebileceğini açıklar. Veri sorumlusu: Barbaros İhtiyar, İstanbul, Türkiye (<a href="mailto:info@barelyazilim.com">info@barelyazilim.com</a>).</p>
+<div class="note"><b>Kısaca:</b> taslakların ve ısı puanların cihazında analiz edilir, sunucumuza gönderilmez. Partnerinle paylaştığın mesajlar ve oturum yanıtları iletimde ve sunucumuzda uçtan uca şifrelidir. Kullanım verisi paylaşımı açıksa uygulama kullanımın Microsoft Clarity ile de kaydedilir; metinlerini, adları ya da puanları gösteren bütün ekranlar bu kayıtlarda maskelidir. Ayarlar'dan kapatabilirsin. Reklam yok, diğer uygulamalarda izleme yok, veri satışı yok.</div>
 <div class="warn">RepairTogether terapi ya da kriz hizmeti değildir. Korkuyorsan ya da zarar görme riskin varsa aşağıdaki <a href="#safety-tr">Güvenlik</a> bölümüne bak.</div>
-<h2>Cihazında kalanlar</h2>
+<h2>Sunucumuza gönderilmeyenler</h2>
 <ul><li>Yumuşatmak ya da çözmek için yazdığın veya yapıştırdığın metin. Analiz motoru cihazda çalışır; taslak ve ısı puanı sunucumuza gönderilmez.</li><li>Isı ölçer, tartışma eğilimi testi ve kişisel örüntülerin.</li><li>Cihaz şifreleme anahtarın (uygulamanın güvenli deposunda).</li></ul>
+<p>Bu ekranlar, aşağıda anlatılan Microsoft Clarity ekran kayıtlarında maskelidir: metin ve sonuçların yerinde boş kutular görünür.</p>
 <h2>Topladıklarımız</h2>
 <div class="table"><table><tr><th>Veri</th><th>Amaç</th><th>Kimliğe bağlı</th></tr>
 <tr><td>Görünen ad (partnerinin gördüğü ad)</td><td>Uygulama işlevi</td><td>Evet</td></tr>
 <tr><td>Kullanıcı kimliği, uygulama cihaz kimliği, bildirim jetonu</td><td>Hesap, eşleşme ve bildirimler</td><td>Evet</td></tr>
 <tr><td>Abonelik durumu (RevenueCat)</td><td>Plus ve Çift planlarını açmak</td><td>Evet</td></tr>
-<tr><td>Mesajlar, onarım cümleleri, oturum yanıtları, anlaşmalar, teşekkür notları, dur kelimesi</td><td>Partnerine iletmek. Yalnız uçtan uca şifreli saklanır; biz okuyamayız</td><td>Evet (şifreli)</td></tr>
+<tr><td>Mesajlar, onarım cümleleri, oturum yanıtları, anlaşmalar, teşekkür notları, dur kelimesi</td><td>Partnerine iletmek. Sunucumuzda yalnız uçtan uca şifreli saklanır; sunucu okuyamaz</td><td>Evet (şifreli)</td></tr>
 <tr><td>İçeriksiz kullanım sayıları (ısı bandı, konu kategorisi, adım numarası)</td><td>Kendi sunucumuzda ürün analitiği</td><td>Hayır (tek yönlü hash)</td></tr>
+<tr><td>Kullanım olayları ve ekran kayıtları (Microsoft Clarity): dokunuşlar, ekran geçişleri ve ısı bandı, konu kategorisi, adım numarası gibi içeriksiz ayrıntılar taşıyan olaylar. Taslak, mesaj, oturum yanıtı, not, anlaşma, ısı puanı, eğilim testi sonucu ya da ad gösteren ekranlar maskelidir. Yalnız özel içerik göstermeyen ekranlar okunur: açılış ve tanıtım ekranları, araç listesi, boş ve yükleniyor ekranları ile ödeme, hesap yedekleme, tek başına mod ve bildirim ayarları sayfaları</td><td>Uygulamanın nasıl kullanıldığını anlamak ve geliştirmek. Ayarlar'dan kapatmadığın sürece açıktır</td><td>Evet (kullanıcı kimliği)</td></tr>
 <tr><td>Çökme raporları (Firebase Crashlytics)</td><td>Hataları düzeltmek</td><td>Hayır</td></tr></table></div>
 <p>E-posta adresi (Apple veya Google giriş jetonu doğrulanır, e-posta saklanmaz), şifre, telefon numarası, konum, rehber, fotoğraf, mikrofon sesi ve SMS ya da sohbet uygulamaların <b>toplanmaz</b>. Uygulamayı hesap açmadan misafir olarak kullanabilirsin.</p>
 <h2>Uçtan uca şifreleme</h2>
-<p>Her cihaz kendi anahtar çiftini üretir. Eşleştiğinizde bir cihazda çift anahtarı oluşturulur ve yalnız senin ve partnerinin cihazlarıyla paylaşılır. İçerik telefondan çıkmadan XChaCha20-Poly1305 ile şifrelenir. Uygulaması olmayan partnere giden web bağlantısında anahtar bağlantının fragment kısmında taşınır, sunucumuza hiç ulaşmaz. Aktarımdaki veri TLS ile korunur.</p>
+<p>Her cihaz kendi anahtar çiftini üretir. Eşleştiğinizde bir cihazda çift anahtarı oluşturulur ve yalnız senin ve partnerinin cihazlarıyla paylaşılır. İçerik telefondan çıkmadan XChaCha20-Poly1305 ile şifrelenir. Uygulaması olmayan partnere giden web bağlantısında anahtar bağlantının fragment kısmında taşınır, sunucumuza hiç ulaşmaz. Aktarımdaki veri TLS ile korunur. Çözülmüş içeriği gösteren ekranlar Microsoft Clarity ekran kayıtlarında maskelidir; içeriği orada da okuyamayız.</p>
 <h2>Partnerin neyi görür?</h2>
 <p>Gönderdiğin onarım cümleleri ve notlar, mola isteğin ve dönüş saatin, ikiniz de yazdıktan sonra adım yanıtların ve imzaladığınız anlaşmalar. Taslaklarını, ısı puanlarını, ısı ölçer seçimlerini, kişisel örüntülerini ve güvenlik ekranını görüp görmediğini göremez.</p>
 <h2>Hizmet sağlayıcılar</h2>
-<ul><li><b>RevenueCat</b>: abonelik durumu.</li><li><b>Apple ve Google</b>: giriş, ödeme ve bildirim iletimi (APNs, Firebase Cloud Messaging).</li><li><b>Firebase Crashlytics</b>: çökme raporları.</li><li><b>Telegram</b>: yeni kayıt ve abonelik olayları için dahili ekip bildirimleri. Bu notlar kullanıcı kimliği, uygulama cihaz kimliği, görünen ad, platform, dil, ülke ve plan bilgisini içerebilir; mesajlarını ve taslaklarını asla içermez.</li><li>Sunucularımız Avrupa Birliği'nde OVH üzerindedir.</li></ul>
-<p>Reklam SDK'sı, reklam kimliği, uygulama izleme (ATT) izni ya da üçüncü taraf analitik kullanmayız. Verini satmayız, reklam için paylaşmayız.</p>
+<ul><li><b>RevenueCat</b>: abonelik durumu.</li><li><b>Apple ve Google</b>: giriş, ödeme ve bildirim iletimi (APNs, Firebase Cloud Messaging).</li><li><b>Firebase Crashlytics</b>: çökme raporları.</li><li><b>Microsoft Clarity</b>: kullanım verisi paylaşımı açıksa kullanım olayları ve özel içerik gösteren ekranları maskeli ekran kayıtları. Microsoft bu verileri kendi gizlilik bildirimine göre işler (<a href="https://privacy.microsoft.com/privacystatement">Microsoft Gizlilik Bildirimi</a>).</li><li><b>Telegram</b>: yeni kayıt ve abonelik olayları için dahili ekip bildirimleri. Bu notlar kullanıcı kimliği, uygulama cihaz kimliği, görünen ad, platform, dil, ülke ve plan bilgisini içerebilir; mesajlarını ve taslaklarını asla içermez.</li><li>Sunucularımız Avrupa Birliği'nde OVH üzerindedir.</li></ul>
+<p>Reklam SDK'sı, reklam kimliği, ya da uygulama izleme (ATT) izni kullanmayız. Tek üçüncü taraf analitik hizmeti Microsoft Clarity'dir. Verini satmayız, reklam için paylaşmayız.</p>
 <h2>Saklama</h2>
 <p>Veriler hesabın var olduğu sürece saklanır. Eşleşmeyi sonlandırırsanız ortak kâse ikinizde de salt okunur olur ve 30 gün sonra silinir. Web bağlantıları 24 saatte sona erer. Kullanılmayan misafir hesapları uzun süre hareketsizlikten sonra silinebilir.</p>
 <h2 id="delete-tr">Verilerini silme</h2>
