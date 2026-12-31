@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Büyüdü hesabını silme</title>
+    <meta name="description" content="Büyüdü hesabınızı ve verilerinizi nasıl sileceğiniz. How to delete your Büyüdü account and data." />
+    <style>
+      :root { --bg: #fdf4f8; --card: #fff; --txt: #2b1d26; --muted: #6d5a66; --brand: #9b3b6e; --on: #fff; --line: #f0d6e3; }
+      @media (prefers-color-scheme: dark) {
+        :root { --bg: #1d151a; --card: #2a1f26; --txt: #f7ebf1; --muted: #c3aeba; --brand: #f0a3c8; --on: #2b1d26; --line: #45333e; }
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--txt); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+      main { max-width: 720px; margin: 0 auto; padding: 28px 18px 48px; }
+      .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+      .brand { font-weight: 800; font-size: 20px; color: var(--brand); }
+      .lang button { min-width: 48px; min-height: 44px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--txt); font: 600 14px system-ui, sans-serif; cursor: pointer; }
+      .lang button[aria-pressed="true"] { background: var(--brand); color: var(--on); }
+      h1 { font-size: clamp(28px, 7vw, 38px); line-height: 1.2; margin: 28px 0 10px; }
+      h2 { font-size: 20px; margin: 0 0 8px; }
+      section > div { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; margin: 16px 0; }
+      ul, ol { margin: 0; padding-left: 22px; }
+      li { margin: 6px 0; }
+      p { margin: 0 0 10px; }
+      a { color: var(--brand); overflow-wrap: anywhere; }
+      footer { color: var(--muted); font-size: 14px; margin-top: 28px; }
+      html[lang="tr"] [data-l="en"], html[lang="en"] [data-l="tr"] { display: none; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="top">
+        <span class="brand">Büyüdü</span>
+        <div class="lang" role="group" aria-label="Dil / Language">
+          <button type="button" data-set="tr" aria-pressed="true">TR</button>
+          <button type="button" data-set="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+
+      <section data-l="tr">
+        <h1>Büyüdü hesabınızı silme</h1>
+        <p>Büyüdü uygulamasındaki ve buyudu.com.tr sitesindeki hesap aynıdır. Birinden sildiğinizde ikisinde de silinir. İşlem geri alınamaz.</p>
+        <div>
+          <h2>Uygulamadan</h2>
+          <ol>
+            <li>Giriş yapın ve Hesabım sekmesini açın.</li>
+            <li>Hesap ve güvenlik bölümüne girin.</li>
+            <li>Hesabı kapat seçeneğine dokunun, uyarıyı onaylayın ve Hesabımı kapat düğmesine basın.</li>
+          </ol>
+        </div>
+        <div>
+          <h2>Siteden</h2>
+          <p><a href="https://www.buyudu.com.tr/hesabim">buyudu.com.tr/hesabim</a> adresinde giriş yapın, Hesap ve güvenlik bölümünden Hesabımı kapat düğmesini kullanın.</p>
+        </div>
+        <div>
+          <h2>Giriş yapamıyorsanız</h2>
+          <p>Hesabınızda kayıtlı e-posta adresinden <a href="mailto:info@buyudu.com.tr?subject=Hesab%C4%B1m%C4%B1%20silin">info@buyudu.com.tr</a> adresine "Hesabımı silin" yazın. Başvurular en geç 30 gün içinde sonuçlandırılır.</p>
+        </div>
+        <div>
+          <h2>Silinen bilgiler</h2>
+          <ul>
+            <li>Ad, telefon, e-posta, şifre bilgisi, il ve ilçe</li>
+            <li>Bebek profili</li>
+            <li>Favoriler, kayıtlı aramalar ve bildirim tercihleri</li>
+            <li>Hesabınızla gönderdiğiniz iletişim formu mesajları</li>
+          </ul>
+          <p style="margin-top: 10px">Satılmış olanlar dahil bütün ilanlarınız yayından kaldırılır.</p>
+        </div>
+        <div>
+          <h2>Kalan kayıtlar</h2>
+          <ul>
+            <li>Gönderdiğiniz mesajlar, karşı tarafın konuşmasında adınız olmadan kalır.</li>
+            <li>Şikayet ve onay kayıtları saklanmaya devam eder.</li>
+            <li>Ziyaret kayıtları hesabınızla ilişkisi kesilmiş olarak en çok 1 yıl tutulur.</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Hesabı kapatmadan veri silme</h2>
+          <p>Bebek profilinizi, favorilerinizi, kayıtlı aramalarınızı ve ilanlarınızı uygulamadan tek tek silebilirsiniz.</p>
+        </div>
+        <footer>Ayrıntılar: <a href="https://www.buyudu.com.tr/yasal/kvkk">KVKK aydınlatma metni</a><br />İletişim: <a href="mailto:info@buyudu.com.tr">info@buyudu.com.tr</a></footer>
+      </section>
+
+      <section data-l="en">
+        <h1>Delete your Büyüdü account</h1>
+        <p>The Büyüdü app and the buyudu.com.tr website share one account. Deleting it in one place deletes it in both. This cannot be undone.</p>
+        <div>
+          <h2>In the app</h2>
+          <ol>
+            <li>Sign in and open the Account tab.</li>
+            <li>Open Account and security.</li>
+            <li>Tap Close account, accept the warning and press Close my account.</li>
+          </ol>
+        </div>
+        <div>
+          <h2>On the website</h2>
+          <p>Sign in at <a href="https://www.buyudu.com.tr/hesabim">buyudu.com.tr/hesabim</a>, open Account and security and press Close my account.</p>
+        </div>
+        <div>
+          <h2>If you cannot sign in</h2>
+          <p>Write "Delete my account" to <a href="mailto:info@buyudu.com.tr?subject=Delete%20my%20account">info@buyudu.com.tr</a> from the email address on your account. Requests are answered within 30 days at the latest.</p>
+        </div>
+        <div>
+          <h2>What is deleted</h2>
+          <ul>
+            <li>Name, phone, email, password details, city and district</li>
+            <li>Baby profile</li>
+            <li>Favourites, saved searches and notification preferences</li>
+            <li>Contact form messages you sent from your account</li>
+          </ul>
+          <p style="margin-top: 10px">All your listings, including sold ones, are taken down.</p>
+        </div>
+        <div>
+          <h2>What is kept</h2>
+          <ul>
+            <li>Messages you sent stay in the other person's conversation without your name.</li>
+            <li>Report and consent records continue to be kept.</li>
+            <li>Visit records are kept for up to 1 year, no longer linked to your account.</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Delete data without closing the account</h2>
+          <p>You can delete your baby profile, favourites, saved searches and listings one by one in the app.</p>
+        </div>
+        <footer>Details: <a href="https://www.buyudu.com.tr/en/legal/kvkk">Privacy notice (KVKK)</a><br />Contact: <a href="mailto:info@buyudu.com.tr">info@buyudu.com.tr</a></footer>
+      </section>
+    </main>
+    <script>
+      (function () {
+        var q = new URLSearchParams(location.search).get("lang");
+        var titles = { tr: "Büyüdü hesabını silme", en: "Delete your Büyüdü account" };
+        function set(x) {
+          document.documentElement.lang = x;
+          document.title = titles[x];
+          document.querySelectorAll("[data-set]").forEach(function (b) {
+            b.setAttribute("aria-pressed", String(b.dataset.set === x));
+          });
+        }
+        document.querySelectorAll("[data-set]").forEach(function (b) {
+          b.onclick = function () { set(b.dataset.set); };
+        });
+        var l = q || (navigator.language || "tr").toLowerCase();
+        set(l.indexOf("tr") === 0 ? "tr" : "en");
+      })();
+    </script>
+  </body>
+</html>
